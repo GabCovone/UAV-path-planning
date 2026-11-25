@@ -1,6 +1,6 @@
 %% Script di Test Batch Ottimizzato per Agente SAC (test_agent.m)
 
-lista_nomi = ["trained_agent_v29_no_deen"];
+lista_nomi = ["untrained_agent"]; %trained_agent_v29_no_deen
 
 for i=1:length(lista_nomi)
     report_agent_fun(lista_nomi{i});
@@ -11,16 +11,16 @@ function report_agent_fun(nome_agente_file)
     
     %% 1. Configurazione Iniziale e Percorsi
 
-    path_simulink = "SAC_RL_env/Inner Loop and Plant Model/High-FidelityModel/";
+    path_simulink = "SAC_RL_env/"; %Inner Loop and Plant Model/High-FidelityModel/";
     load_system("SAC_RL_env");
 
-    plantModelFi = 1;            
-    useHeading = 1;              
-    initialGainsMultiplier = 15;
+    % plantModelFi = 1;            
+    % useHeading = 1;              
+    % initialGainsMultiplier = 15;
 
-    assignin('base', 'plantModelFi', plantModelFi);
-    assignin('base', 'useHeading', useHeading);
-    assignin('base', 'initialGainsMultiplier', initialGainsMultiplier);
+    % assignin('base', 'plantModelFi', plantModelFi);
+    % assignin('base', 'useHeading', useHeading);
+    % assignin('base', 'initialGainsMultiplier', initialGainsMultiplier);
 
     
     % Abilita il salvataggio su file della posizione
@@ -33,7 +33,7 @@ function report_agent_fun(nome_agente_file)
     Ts = 0.1;
     assignin('base', 'Ts', Ts);
     
-    path_DB_scenari = 'test_scenarios_L1.mat';
+    path_DB_scenari = 'train_scenarios_L2.mat';
     file_registro = fullfile(pwd, 'registro_morti.txt'); 
     
     % --- Parametrizzazione Nomi e Directory ---

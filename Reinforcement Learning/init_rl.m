@@ -5,9 +5,9 @@ rng(2);
 % - Sia stato eseguito init_simulation.m per configurare Simulink
 % - Sia presente un modello DEEN preaddestrato nel path
 
-plantModelFi = 1;            
-useHeading = 1;              
-initialGainsMultiplier = 15; 
+% plantModelFi = 1;            
+% useHeading = 1;              
+% initialGainsMultiplier = 15; 
 
 %% rete DEEN (per ora non utilizzata)
 

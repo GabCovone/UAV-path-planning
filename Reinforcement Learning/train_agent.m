@@ -6,7 +6,8 @@ initialGainsMultiplier = 15;
 
 evalin('base', 'clear eval_scenario_idx');
 
-path = "SAC_RL_env/Inner Loop and Plant Model/High-FidelityModel/";
+%path = "SAC_RL_env/Inner Loop and Plant Model/High-FidelityModel/";
+path = "SAC_RL_env/";
 
 load_system("SAC_RL_env");
 

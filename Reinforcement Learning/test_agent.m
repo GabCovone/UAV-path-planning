@@ -2,13 +2,14 @@
 clear eval_scenario_idx; clc; close all;
 
 %% 1. Configurazione Iniziale e Percorsi
-path = "SAC_RL_env/Inner Loop and Plant Model/High-FidelityModel/";
+%path = "SAC_RL_env/Inner Loop and Plant Model/High-FidelityModel/";
+path = "SAC_RL_env/";
 load_system("SAC_RL_env");
 
-plantModelFi = 1;            
-useHeading = 0;              
-initialGainsMultiplier = 0.5; %15 0.5
-%tunePositionController = 0;
+% plantModelFi = 1;            
+% useHeading = 0;              
+% initialGainsMultiplier = 1/4; %0.5; %15 0.5
+
 
 if get_param(strcat(path, "pos_agente To File"), 'Commented') == "on"
     set_param(strcat(path, "pos_agente To File"), 'Commented', 'off');
@@ -26,13 +27,13 @@ end
 save_system('SAC_RL_env')
 
 rng(1);
-scenario_idx = 16; %3; %5 16
+scenario_idx = 5; %3; %5 16
 assignin('base', 'eval_scenario_idx', scenario_idx);
 
 Ts = 0.1;
 assignin('base', 'Ts', Ts);
 
-path_DB_scenari = 'test_scenarios_L1.mat'; %test_scenarios_L1  training_scenarios_lv2
+path_DB_scenari = 'test_scenarios_L4.mat'; %test_scenarios_L1  training_scenarios_lv2
 % Usa il percorso assoluto per garantire che MATLAB e Simulink scrivano nello stesso posto
 file_registro = fullfile(pwd, 'registro_morti.txt'); 
 
@@ -41,7 +42,7 @@ file_registro = fullfile(pwd, 'registro_morti.txt');
 
 % 1. Carica l'ambiente
 [obsInfo, actInfo, numObs, numAct, actLimit] = get_obsInfo_actInfo();
-
+% validation_scenarios
 env = get_RL_env(obsInfo, actInfo, actLimit, path_DB_scenari, "validation_scenarios.mat", true, fullfile(pwd, 'registro_morti.txt'));
 
 % 4. Reset
@@ -56,11 +57,11 @@ reset(env);
 
 env = get_RL_env(obsInfo, actInfo, actLimit, path_DB_scenari, "validation_scenarios.mat", true, fullfile(pwd, 'registro_morti.txt'));
 
-agent_name = 'saved_agent'; % in genere agent, certe volte è saved_agent
+agent_name = 'agent'; % in genere agent, certe volte è saved_agent
 
 % 2. Carica l'agente salvato
 %load('versioni_agenti/agente_v12_rewardexpscaling_816.mat', agent_name);
-load('trained_agent_v28_no_deen', agent_name);
+load('untrained_agent', agent_name);
 
 % 3. Definisci le opzioni di simulazione
 % Vogliamo fargli fare 1 solo episodio, con un massimo di 5500 step (es. 50 secondi a 10Hz)
@@ -84,7 +85,7 @@ disp(['Reward totale ottenuto: ', num2str(reward_totale)]);
 
 %% --- 6. Recupero Telemetria Diretto (Ricerca Globale) ---
 
-load('sim_pos_agente.mat');
+load('sim_pos_agente_1.mat'); % sim_pos_agente.mat per simulazione con XY_control
     
 if ~isempty(sim_pos_agente)
     
@@ -104,6 +105,7 @@ if ~isempty(sim_pos_agente)
     end
     
     disp('✅ Telemetria recuperata con successo dalla gerarchia!');
+    
     graphic_func(path_DB_scenari, scenario_corrente, dati_pos, vettore_tempi); 
 else
     disp('❌ Errore: "log_posizione" non trovato in nessuna sottocartella.');

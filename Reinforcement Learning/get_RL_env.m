@@ -23,7 +23,9 @@ function env = get_RL_env(obsInfo, actInfo, actLimit, path_DB_scenari, path_DB_s
     assignin('base', 'logPathValid_num', int8(logPathValid_padded))
 
     mdl = 'SAC_RL_env';
-    agentBlk = [mdl, '/Inner Loop and Plant Model/High-FidelityModel/RL Agent'];
+    %agentBlk = [mdl, '/Inner Loop and Plant Model/High-FidelityModel/RL
+    %Agent']; % modello vecchio
+    agentBlk = [mdl, '/RL Agent'];
 
     % Assegnazione nel workspace dei limiti per la normalizzazione
     assignin('base', 'max_delta', actLimit);
@@ -132,6 +134,7 @@ function in = localResetFcn(in)
     
     % Assegnazioni Posizioni
     initial_pos = scenario.map.q_start; 
+    initial_pos_ned = [initial_pos(1),initial_pos(2),-initial_pos(3)];
     init_vel = [0; 0; 0];
     initial_yaw = scenario.sim_yaw_des.Data(1);
     init_euler = [0; 0; initial_yaw];
@@ -140,6 +143,7 @@ function in = localResetFcn(in)
     bounds.z_min = squeeze(min(scenario.map.v(:,3,:))); bounds.z_max = squeeze(max(scenario.map.v(:,3,:)));
     
     % Workspace
+    assignin('base', 'init_pos_ned', initial_pos_ned);
     assignin('base', 'init_pos', initial_pos);
     assignin('base', 'init_vel', init_vel);
     assignin('base', 'init_euler', init_euler);
