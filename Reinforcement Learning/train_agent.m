@@ -1,6 +1,6 @@
-plantModelFi = 1;            
-useHeading = 1;              
-initialGainsMultiplier = 15;
+% plantModelFi = 1;            
+% useHeading = 1;              
+% initialGainsMultiplier = 15;
 
 %%
 
@@ -17,6 +17,9 @@ end
 if get_param(strcat(path, "rays_curr To File"), 'Commented') == "off"
     set_param(strcat(path, "rays_curr To File"), 'Commented', 'on');
 end
+% if get_param(strcat(path, "sim_vel_des From Workspace"), 'Commented') == "off"
+%     set_param(strcat(path, "sim_vel_des From Workspace"), 'Commented', 'on');
+% end
 
 displayBlks = find_system(path,'SearchDepth',1,'IncludeCommented', 'on','BlockType','Display');
 
@@ -39,11 +42,16 @@ resumeTraining = false;
 if ~resumeTraining
     agent = get_RL_agent(obsInfo, actInfo, numObs, numAct, actLimit, Ts);
 else
-    saved_agent = load('trained_agent_part1.mat'); 
-    agent = saved_agent.agent;
-    trainStats = saved_agent.trainStats;
+    agent_name = 'saved_agent'; % in genere agent, certe volte è saved_agent
+    trainStats_name = "savedAgentResult"; % in genere trainStats, certe volte è savedAgentResult
+    agent_path = 'agenti_salvati_v2_lv2_v1/Agent200.mat'; 
+    agent = load(agent_path, agent_name);
+    agent = getfield(agent,agent_name);
+    %agent = getfield(trainStats,agent_name);
+    trainStats = load(agent_path, trainStats_name);
+    trainStats = getfield(trainStats,trainStats_name);
 end
-
+%%
 % 
 % agent.AgentOptions.ActorOptimizerOptions.LearnRate = 5e-5;
 % [agent.AgentOptions.CriticOptimizerOptions.LearnRate] = deal(1e-4);
@@ -63,7 +71,7 @@ end
 
 %% Training
 
-saveAgentFrequency = 300;
+saveAgentFrequency = 100;
 
 trainOpts = rlTrainingOptions(...
     'MaxEpisodes', 5000, ...

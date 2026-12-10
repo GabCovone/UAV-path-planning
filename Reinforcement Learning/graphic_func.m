@@ -1,4 +1,9 @@
-function graphic_func(path_DB_scenari, idx_scenario, log_posizione, vettore_tempi)
+function graphic_func(path_DB_scenari, idx_scenario, log_posizione, vettore_tempi, ned)
+
+    if nargin < 5 || isempty(ned)
+        ned = true;
+    end
+
     set(gcf, 'Renderer', 'opengl');
 
     disp('Generazione del grafico 3D statico in corso...');
@@ -12,6 +17,11 @@ function graphic_func(path_DB_scenari, idx_scenario, log_posizione, vettore_temp
         X = log_posizione(1, :)';
         Y = log_posizione(2, :)';
         Z = log_posizione(3, :)';
+    end
+
+    % Scambio X e Y per il drone se in coordinate NED (con Z già invertita verso l'alto)
+    if ned
+        [X, Y] = deal(Y, X);
     end
     
     % 2. Recupero del Sample Time (Ts) e Calcolo Tempo Finale
@@ -31,12 +41,16 @@ function graphic_func(path_DB_scenari, idx_scenario, log_posizione, vettore_temp
     % 3. Setup della Figura
     set(gcf, 'Name', 'Analisi Volo SAC (Statica)')
     set(gcf, 'Color', 'w');
-    set(gcf,'Position', [100, 100, 800, 600]);
+    set(gcf, 'Position', [100, 100, 800, 600]);
     hold on; grid on; view(30, 30);
-    xlabel('X [m]'); ylabel('Y [m]'); zlabel('Z [m]');
+    if ned
+        xlabel('Y (Est) [m]'); ylabel('X (Nord) [m]'); zlabel('Z [m]');
+    else
+        xlabel('X [m]'); ylabel('Y [m]'); zlabel('Z [m]');
+    end
     title('Traiettoria 3D Completa vs Ostacoli Dinamici');
     
-    % % 4. Caricamento Dati Scenario
+    % 4. Caricamento Dati Scenario
     data = load(path_DB_scenari); 
     scenario = data.scenari(idx_scenario);
 
@@ -45,10 +59,21 @@ function graphic_func(path_DB_scenari, idx_scenario, log_posizione, vettore_temp
     n_collision = scenario.map.n_collision;
     goal = scenario.map.q_goal;
     dyn_obs = scenario.dynamic_obstacles;
+
+    % Scambio X e Y per tutti gli elementi dello scenario se ned == true
+    if ned
+        if ~isempty(v)
+            v = v(:, [2 1 3], :);
+        end
+        pos_des = pos_des(:, [2 1 3]);
+        goal = goal([2 1 3]);
+        for k = 1:length(dyn_obs)
+            dyn_obs(k).p0 = dyn_obs(k).p0([2 1 3]);
+            dyn_obs(k).v  = dyn_obs(k).v([2 1 3]);
+        end
+    end
     
     % 5. Rendering Città (Ostacoli Statici - OTTIMIZZATO PER LE PERFORMANCE)
-    % disp('Rendering della città 3D in corso...');
-
     disp('Disegno della città 3D in corso...');
     for k = 1:n_collision
         V_b = v(:,:,k); 
@@ -58,7 +83,6 @@ function graphic_func(path_DB_scenari, idx_scenario, log_posizione, vettore_temp
     
     % 6. Rendering Ostacoli Dinamici (Traiettorie e Sfere)
     if ~isempty(dyn_obs)
-        % Calcolo scala visiva per mappe molto grandi
         max_span = max(max(X)-min(X), max(Y)-min(Y));
         visual_scale = max(1, max_span / 500); 
         [sphere_X, sphere_Y, sphere_Z] = sphere(20); 
@@ -66,7 +90,7 @@ function graphic_func(path_DB_scenari, idx_scenario, log_posizione, vettore_temp
         for k = 1:length(dyn_obs)
             r_visivo = dyn_obs(k).radius * visual_scale; 
             p0 = dyn_obs(k).p0;
-            p_end = p0 + dyn_obs(k).v * t_end; % Posizione finale dell'ostacolo
+            p_end = p0 + dyn_obs(k).v * t_end;
             
             % Disegna Sfera di PARTENZA (Più opaca)
             surf(sphere_X * r_visivo + p0(1), sphere_Y * r_visivo + p0(2), sphere_Z * r_visivo + p0(3), ...
@@ -84,10 +108,7 @@ function graphic_func(path_DB_scenari, idx_scenario, log_posizione, vettore_temp
     end
     
     % 7. Rendering Elementi Drone ISTANTANEO
-    % Traiettoria Ideale
     plot3(pos_des(:,1), pos_des(:,2), pos_des(:,3), 'Color', [0 0.8 1], 'LineWidth', 1, 'DisplayName', 'Traiettoria Ideale');
-    
-    % Traiettoria reale
     plot3(X, Y, Z, 'Color', 'b', 'LineWidth', 2.5, 'DisplayName', 'Traiettoria reale');
     
     % Marker Start, End, Target

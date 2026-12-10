@@ -17,6 +17,9 @@ end
 if get_param(strcat(path, "rays_curr To File"), 'Commented') == "on"
     set_param(strcat(path, "rays_curr To File"), 'Commented', 'off');
 end
+% if get_param(strcat(path, "sim_vel_des From Workspace"), 'Commented') == "on"
+%     set_param(strcat(path, "sim_vel_des From Workspace"), 'Commented', 'off');
+% end
 
 displayBlks = find_system(path,'SearchDepth',1,'IncludeCommented', 'on','BlockType','Display');
 
@@ -27,27 +30,27 @@ end
 save_system('SAC_RL_env')
 
 rng(1);
-scenario_idx = 5; %3; %5 16
+scenario_idx = 3; %3; %5 16 % 3 di L1mod ha 4.9 di raggio
 assignin('base', 'eval_scenario_idx', scenario_idx);
 
 Ts = 0.1;
 assignin('base', 'Ts', Ts);
 
-path_DB_scenari = 'test_scenarios_L4.mat'; %test_scenarios_L1  training_scenarios_lv2
+path_DB_scenari = 'test_scenarios_L3.mat'; %test_scenarios_L1  training_scenarios_lv2
 % Usa il percorso assoluto per garantire che MATLAB e Simulink scrivano nello stesso posto
 file_registro = fullfile(pwd, 'registro_morti.txt'); 
 
 
 %% temp per debugging PID
 
-% 1. Carica l'ambiente
-[obsInfo, actInfo, numObs, numAct, actLimit] = get_obsInfo_actInfo();
-% validation_scenarios
-env = get_RL_env(obsInfo, actInfo, actLimit, path_DB_scenari, "validation_scenarios.mat", true, fullfile(pwd, 'registro_morti.txt'));
-
-% 4. Reset
-disp('Avvio reset...');
-reset(env);
+% % 1. Carica l'ambiente
+% [obsInfo, actInfo, numObs, numAct, actLimit] = get_obsInfo_actInfo();
+% % validation_scenarios
+% env = get_RL_env(obsInfo, actInfo, actLimit, path_DB_scenari, "validation_scenarios.mat", true, fullfile(pwd, 'registro_morti.txt'));
+% 
+% % 4. Reset
+% disp('Avvio reset...');
+% reset(env);
 
 
 %%
@@ -57,11 +60,11 @@ reset(env);
 
 env = get_RL_env(obsInfo, actInfo, actLimit, path_DB_scenari, "validation_scenarios.mat", true, fullfile(pwd, 'registro_morti.txt'));
 
-agent_name = 'agent'; % in genere agent, certe volte è saved_agent
+agent_name = 'saved_agent'; % in genere agent, certe volte è saved_agent
 
-% 2. Carica l'agente salvato
+% 2. Carica l'agente salvato % temp_agente/trained_agent.mat
 %load('versioni_agenti/agente_v12_rewardexpscaling_816.mat', agent_name);
-load('untrained_agent', agent_name);
+load('agenti_salvati_v3_lv1mod_v1/Agent1200.mat', agent_name); %agenti_salvati_v2_lv1mod_v2/Agent1500.mat
 
 % 3. Definisci le opzioni di simulazione
 % Vogliamo fargli fare 1 solo episodio, con un massimo di 5500 step (es. 50 secondi a 10Hz)

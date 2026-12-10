@@ -1,0 +1,2975 @@
+========================================================
+INIZIO NUOVO ADDESTRAMENTO: 08-Dec-2026 17:47:23
+========================================================
+Ep (Worker) | Step | Reward Totale | Motivo Terminazione
+--------------------------------------------------------
+Step: 63 | Rwd: -392.09 | Distanza goal: 643.42 | Motivo: Deviazione eccessiva
+azioni: -94.332580 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.247414
+
+Step: 55 | Rwd: -381.93 | Distanza goal: 755.29 | Motivo: Deviazione eccessiva
+azioni: -82.191418 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 0.263100
+
+Step: 111 | Rwd: -499.27 | Distanza goal: 565.66 | Motivo: Collisione ostacolo
+azioni: -161.002527 | ostacoli: -44.953729 | posizione: 0.000000 | velocita: 0.000000 | progresso: 6.690604
+
+Step: 394 | Rwd: -896.54 | Distanza goal: 187.48 | Motivo: Collisione ostacolo
+azioni: -576.966702 | ostacoli: -46.103001 | posizione: 0.000000 | velocita: 0.000000 | progresso: 26.527067
+
+Step: 419 | Rwd: -901.42 | Distanza goal: 229.92 | Motivo: Deviazione eccessiva
+azioni: -630.186167 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 28.766178
+
+Step: 516 | Rwd: -416.86 | Distanza goal: 1.38 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -741.576767 | ostacoli: -11.820822 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.532946
+
+Step: 746 | Rwd: -723.69 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1070.157230 | ostacoli: -0.326700 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.793035
+
+Step: 502 | Rwd: -388.67 | Distanza goal: 1.51 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -723.513665 | ostacoli: -0.262729 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.104077
+
+Step: 502 | Rwd: -393.54 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -728.544537 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.003158
+
+Step: 659 | Rwd: -1294.14 | Distanza goal: 97.82 | Motivo: Schianto a terra
+azioni: -962.376412 | ostacoli: -70.248202 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.481367
+
+Step: 743 | Rwd: -730.64 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1062.837934 | ostacoli: -13.093361 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.292382
+
+Step: 478 | Rwd: -393.43 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -693.454008 | ostacoli: -33.649532 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.668735
+
+Step: 477 | Rwd: -420.88 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -692.069561 | ostacoli: -63.698368 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.892446
+
+Step: 698 | Rwd: -656.37 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1000.800611 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.433355
+
+Step: 507 | Rwd: -402.70 | Distanza goal: 1.28 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -738.525814 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.829541
+
+Step: 560 | Rwd: -474.95 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -809.855322 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.900717
+
+Step: 638 | Rwd: -598.38 | Distanza goal: 1.07 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -936.734911 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.352685
+
+Step: 246 | Rwd: -842.52 | Distanza goal: 547.39 | Motivo: Collisione ostacolo
+azioni: -389.605630 | ostacoli: -170.051692 | posizione: 0.000000 | velocita: 0.000000 | progresso: 17.142213
+
+Step: 553 | Rwd: -563.38 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -898.311277 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.927155
+
+Step: 835 | Rwd: -1716.91 | Distanza goal: 120.96 | Motivo: Deviazione eccessiva
+azioni: -1341.583808 | ostacoli: -122.618002 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.290303
+
+Step: 194 | Rwd: -581.79 | Distanza goal: 385.80 | Motivo: Deviazione eccessiva
+azioni: -296.628038 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 14.839678
+
+Step: 512 | Rwd: -536.29 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -779.245712 | ostacoli: -93.770634 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.728466
+
+Step: 1228 | Rwd: -1628.05 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1968.852182 | ostacoli: -1.123210 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.926760
+
+Step: 58 | Rwd: -390.31 | Distanza goal: 699.21 | Motivo: Deviazione eccessiva
+azioni: -91.315534 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 1.007029
+
+Step: 658 | Rwd: -664.29 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1001.898436 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.610530
+
+Step: 856 | Rwd: -957.08 | Distanza goal: 1.47 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1295.298077 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.213457
+
+Step: 1004 | Rwd: -1184.17 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1525.983337 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.814201
+
+Step: 810 | Rwd: -995.96 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1226.150742 | ostacoli: -108.166333 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.357409
+
+Step: 809 | Rwd: -887.00 | Distanza goal: 1.53 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1228.810743 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.808119
+
+Step: 1978 | Rwd: -2848.37 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -3203.338566 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 54.968101
+
+Step: 259 | Rwd: -700.10 | Distanza goal: 361.34 | Motivo: Collisione ostacolo
+azioni: -372.003833 | ostacoli: -46.296674 | posizione: 0.000000 | velocita: 0.000000 | progresso: 18.195539
+
+Step: 753 | Rwd: -816.86 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1130.339818 | ostacoli: -22.385345 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.864880
+
+Step: 802 | Rwd: -844.34 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1184.166474 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.827539
+
+Step: 1066 | Rwd: -1338.19 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1622.250375 | ostacoli: -62.894965 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.955951
+
+Step: 697 | Rwd: -725.05 | Distanza goal: 1.12 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1004.631038 | ostacoli: -68.040450 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.621873
+
+Step: 500 | Rwd: -299.63 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -634.266908 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.641880
+
+Step: 604 | Rwd: -428.38 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -767.737349 | ostacoli: -1.288562 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.642342
+
+Step: 662 | Rwd: -500.39 | Distanza goal: 1.58 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -839.691303 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.304629
+
+Step: 720 | Rwd: -592.42 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -931.386975 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.962066
+
+Step: 793 | Rwd: -698.40 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1019.739087 | ostacoli: -25.574980 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.917063
+
+Step: 752 | Rwd: -703.02 | Distanza goal: 0.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -953.341783 | ostacoli: -100.189806 | posizione: 0.000000 | velocita: 0.000000 | progresso: 50.508084
+
+Step: 481 | Rwd: -371.12 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -603.801678 | ostacoli: -101.435463 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.114154
+
+Step: 847 | Rwd: -755.54 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1084.646502 | ostacoli: -9.139206 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.242709
+
+Step: 597 | Rwd: -471.37 | Distanza goal: 1.51 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -807.675678 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.306726
+
+Step: 585 | Rwd: -1194.34 | Distanza goal: 17.58 | Motivo: Collisione ostacolo
+azioni: -784.588933 | ostacoli: -145.476497 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.724158
+
+Step: 585 | Rwd: -517.86 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -785.936526 | ostacoli: -66.770364 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.844489
+
+Step: 602 | Rwd: -696.99 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -840.749836 | ostacoli: -191.931965 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.692158
+
+Step: 749 | Rwd: -736.50 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1006.404527 | ostacoli: -65.477165 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.381218
+
+Step: 400 | Rwd: -748.26 | Distanza goal: 175.67 | Motivo: Collisione ostacolo
+azioni: -421.997806 | ostacoli: -53.260221 | posizione: 0.000000 | velocita: 0.000000 | progresso: 26.994289
+
+Step: 488 | Rwd: -198.19 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -533.713111 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.527441
+
+Step: 540 | Rwd: -228.70 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -567.552193 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.849616
+
+Step: 555 | Rwd: -308.12 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -596.360442 | ostacoli: -46.156168 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.396194
+
+Step: 620 | Rwd: -332.58 | Distanza goal: 1.52 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -662.731124 | ostacoli: -7.224088 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.376441
+
+Step: 631 | Rwd: -347.57 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -687.977999 | ostacoli: -0.660520 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.070927
+
+Step: 603 | Rwd: -305.39 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -642.998811 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.607100
+
+Step: 731 | Rwd: -435.68 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -777.813428 | ostacoli: -4.979896 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.116547
+
+Step: 474 | Rwd: -902.34 | Distanza goal: 167.92 | Motivo: Deviazione eccessiva
+azioni: -500.894240 | ostacoli: -131.550024 | posizione: 0.000000 | velocita: 0.000000 | progresso: 30.105990
+
+Step: 554 | Rwd: -254.10 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -589.421475 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.323340
+
+Step: 64 | Rwd: -363.01 | Distanza goal: 895.04 | Motivo: Deviazione eccessiva
+azioni: -63.782642 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 0.769295
+
+Step: 567 | Rwd: -196.26 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -530.910080 | ostacoli: -1.052258 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.706390
+
+Step: 36 | Rwd: -389.00 | Distanza goal: 876.29 | Motivo: Collisione ostacolo
+azioni: -25.716514 | ostacoli: -65.773406 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.490133
+
+Step: 589 | Rwd: -207.47 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -534.577916 | ostacoli: -13.534692 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.644505
+
+Step: 615 | Rwd: -247.12 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -581.654801 | ostacoli: -3.583493 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.113685
+
+Step: 648 | Rwd: -442.22 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -619.858327 | ostacoli: -164.455543 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.090973
+
+Step: 511 | Rwd: -39.22 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -374.278750 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.061342
+
+Step: 644 | Rwd: -125.29 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -467.150567 | ostacoli: -0.802908 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.661740
+
+Step: 552 | Rwd: -53.17 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -388.126072 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.951467
+
+Step: 574 | Rwd: -85.37 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -417.291761 | ostacoli: -4.662260 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.587860
+
+Step: 614 | Rwd: -218.48 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -443.237197 | ostacoli: -113.597380 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.350764
+
+Step: 608 | Rwd: -246.51 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -452.660692 | ostacoli: -130.869321 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.022310
+
+Step: 543 | Rwd: -53.49 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -389.971340 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.484944
+
+Step: 859 | Rwd: -454.60 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -620.622461 | ostacoli: -177.692822 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.714861
+
+Step: 549 | Rwd: -48.93 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -384.926869 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.000278
+
+Step: 555 | Rwd: -71.63 | Distanza goal: 1.37 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -374.931047 | ostacoli: -31.948082 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.252525
+
+Step: 645 | Rwd: -737.76 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -464.712470 | ostacoli: -612.830281 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.779829
+
+Step: 410 | Rwd: -569.26 | Distanza goal: 200.32 | Motivo: Deviazione eccessiva
+azioni: -297.045937 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 27.782088
+
+Step: 520 | Rwd: -53.22 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -387.807927 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.583958
+
+Step: 503 | Rwd: -30.55 | Distanza goal: 1.46 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -368.003378 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.451419
+
+Step: 592 | Rwd: -91.44 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -430.809407 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.369820
+
+Step: 607 | Rwd: -111.44 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -447.099439 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.657635
+
+Step: 600 | Rwd: -286.88 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -462.983150 | ostacoli: -160.350330 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.455817
+
+Step: 602 | Rwd: -124.66 | Distanza goal: 1.49 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -460.111454 | ostacoli: -3.044734 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.493021
+
+Step: 731 | Rwd: -210.02 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -533.846897 | ostacoli: -23.319688 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.146981
+
+Step: 508 | Rwd: -55.12 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -384.476839 | ostacoli: -5.511044 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.866773
+
+Step: 530 | Rwd: -66.24 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -398.987280 | ostacoli: -3.028903 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.774402
+
+Step: 713 | Rwd: -215.33 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -542.100831 | ostacoli: -11.678702 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.452904
+
+Step: 597 | Rwd: -115.21 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -450.000468 | ostacoli: -0.035982 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.826474
+
+Step: 542 | Rwd: -79.75 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -414.838011 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.090652
+
+Step: 562 | Rwd: -78.20 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -412.424751 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.223671
+
+Step: 662 | Rwd: -162.14 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -486.441600 | ostacoli: -17.549653 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.851261
+
+Step: 207 | Rwd: -431.93 | Distanza goal: 430.33 | Motivo: Deviazione eccessiva
+azioni: -148.288228 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 16.358531
+
+Step: 509 | Rwd: -72.33 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -409.381508 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.049152
+
+Step: 539 | Rwd: -80.01 | Distanza goal: 1.26 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -420.248423 | ostacoli: -0.000004 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.241473
+
+Step: 636 | Rwd: -165.59 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -491.156463 | ostacoli: -8.976661 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.547518
+
+Step: 647 | Rwd: -152.98 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -496.920833 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.939787
+
+Step: 590 | Rwd: -137.44 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -473.311286 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.867236
+
+Step: 550 | Rwd: -125.58 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -435.585261 | ostacoli: -24.431729 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.439640
+
+Step: 574 | Rwd: -116.28 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -451.652562 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.371155
+
+Step: 542 | Rwd: -95.29 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -430.020309 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.734121
+
+Step: 521 | Rwd: -128.39 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -463.069654 | ostacoli: -1.241415 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.924959
+
+Step: 515 | Rwd: -144.25 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -449.309657 | ostacoli: -30.305042 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.367021
+
+Step: 562 | Rwd: -169.72 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -482.182626 | ostacoli: -21.847788 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.311101
+
+Step: 606 | Rwd: -164.63 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -506.034627 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.409320
+
+Step: 782 | Rwd: -1023.56 | Distanza goal: 39.38 | Motivo: Collisione ostacolo
+azioni: -680.269085 | ostacoli: -92.365055 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.074282
+
+Step: 186 | Rwd: -441.59 | Distanza goal: 423.41 | Motivo: Deviazione eccessiva
+azioni: -154.694577 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 13.101390
+
+Step: 458 | Rwd: -68.19 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -403.032951 | ostacoli: -0.002561 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.848720
+
+Step: 535 | Rwd: -120.58 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -459.445060 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.868182
+
+Step: 564 | Rwd: -166.51 | Distanza goal: 1.64 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -480.795592 | ostacoli: -21.663193 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.947029
+
+Step: 602 | Rwd: -191.40 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -530.821869 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.425897
+
+Step: 650 | Rwd: -204.08 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -542.138056 | ostacoli: -0.287639 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.346885
+
+Step: 595 | Rwd: -187.08 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -521.602590 | ostacoli: -7.448893 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.972352
+
+Step: 524 | Rwd: -111.36 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -449.503509 | ostacoli: -0.044723 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.185506
+
+Step: 829 | Rwd: -974.41 | Distanza goal: 146.93 | Motivo: Schianto a terra
+azioni: -723.279302 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 48.873039
+
+Step: 492 | Rwd: -748.99 | Distanza goal: 44.43 | Motivo: Collisione ostacolo
+azioni: -424.332033 | ostacoli: -59.281213 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.625825
+
+Step: 539 | Rwd: 110.51 | Distanza goal: 1.25 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -229.758891 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.270517
+
+Step: 679 | Rwd: -252.17 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -581.690276 | ostacoli: -11.587602 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.111260
+
+Step: 655 | Rwd: 38.80 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -278.967832 | ostacoli: -26.087909 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.858185
+
+Step: 605 | Rwd: 80.66 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -257.789584 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.447120
+
+Step: 538 | Rwd: -21.11 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -343.290998 | ostacoli: -13.768106 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.953865
+
+Step: 538 | Rwd: -109.47 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -340.042403 | ostacoli: -108.829207 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.401069
+
+Step: 559 | Rwd: -20.46 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -357.543313 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.087311
+
+Step: 660 | Rwd: -695.89 | Distanza goal: 100.02 | Motivo: Deviazione eccessiva
+azioni: -432.286217 | ostacoli: -2.447553 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.846958
+
+Step: 701 | Rwd: -167.00 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -467.432000 | ostacoli: -46.305616 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.738904
+
+Step: 481 | Rwd: -17.76 | Distanza goal: 1.42 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -341.964217 | ostacoli: -10.624831 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.829406
+
+Step: 541 | Rwd: -120.64 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -382.835108 | ostacoli: -76.734616 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.926292
+
+Step: 542 | Rwd: -45.00 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -380.094581 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.095147
+
+Step: 550 | Rwd: -99.40 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -403.963497 | ostacoli: -29.816124 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.376876
+
+Step: 611 | Rwd: -84.67 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -427.465677 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.796797
+
+Step: 549 | Rwd: -120.09 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -392.034644 | ostacoli: -67.663708 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.605664
+
+Step: 743 | Rwd: -195.60 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -538.932912 | ostacoli: -4.518992 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.852810
+
+Step: 606 | Rwd: -92.03 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -427.005854 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.971624
+
+Step: 563 | Rwd: -182.45 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -398.573338 | ostacoli: -118.999855 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.125516
+
+Step: 587 | Rwd: -102.18 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -402.050507 | ostacoli: -36.538766 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.407903
+
+Step: 685 | Rwd: -181.46 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -496.620258 | ostacoli: -21.819862 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.975865
+
+Step: 477 | Rwd: 51.32 | Distanza goal: 1.60 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -283.460650 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.784928
+
+Step: 518 | Rwd: 21.29 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -313.330232 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.622693
+
+Step: 496 | Rwd: 45.35 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -288.601360 | ostacoli: -0.099060 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.053111
+
+Step: 57 | Rwd: -333.76 | Distanza goal: 803.95 | Motivo: Deviazione eccessiva
+azioni: -35.056444 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 1.294975
+
+Step: 554 | Rwd: -35.98 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -373.848379 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.865440
+
+Step: 537 | Rwd: -23.15 | Distanza goal: 0.53 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -363.440154 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.294379
+
+Step: 532 | Rwd: -22.06 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -357.631751 | ostacoli: -0.033263 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.607229
+
+Step: 547 | Rwd: -84.53 | Distanza goal: 1.63 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -367.306001 | ostacoli: -52.980893 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.756156
+
+Step: 678 | Rwd: -114.41 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -456.601162 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.190705
+
+Step: 736 | Rwd: -149.00 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -494.538113 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.534148
+
+Step: 705 | Rwd: -144.88 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -488.988645 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.104258
+
+Step: 594 | Rwd: -63.78 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -400.940876 | ostacoli: -5.542975 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.708143
+
+Step: 485 | Rwd: 10.91 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -322.676951 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.584976
+
+Step: 498 | Rwd: -16.51 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -350.473087 | ostacoli: -1.178233 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.136800
+
+Step: 494 | Rwd: 0.96 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -335.351329 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.312891
+
+Step: 730 | Rwd: -164.68 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -508.797778 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.114753
+
+Step: 695 | Rwd: -142.99 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -485.594821 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.601872
+
+Step: 799 | Rwd: -205.01 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -547.062142 | ostacoli: -8.765835 | posizione: 0.000000 | velocita: 0.000000 | progresso: 50.813352
+
+Step: 158 | Rwd: -438.67 | Distanza goal: 472.39 | Motivo: Collisione ostacolo
+azioni: -105.961838 | ostacoli: -42.968078 | posizione: 0.000000 | velocita: 0.000000 | progresso: 10.261480
+
+Step: 868 | Rwd: -272.80 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -602.388711 | ostacoli: -20.040974 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.627442
+
+Step: 475 | Rwd: 17.18 | Distanza goal: 1.18 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -317.716089 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.899144
+
+Step: 478 | Rwd: -698.74 | Distanza goal: 170.38 | Motivo: Deviazione eccessiva
+azioni: -324.396684 | ostacoli: -104.603383 | posizione: 0.000000 | velocita: 0.000000 | progresso: 30.255832
+
+Step: 529 | Rwd: -8.71 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -347.317368 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.612245
+
+Step: 477 | Rwd: -58.64 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -320.874840 | ostacoli: -71.811288 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.050535
+
+Step: 487 | Rwd: 25.96 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -310.398423 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.362124
+
+Step: 560 | Rwd: -34.24 | Distanza goal: 1.50 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -375.604397 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.361014
+
+Step: 671 | Rwd: -208.18 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -436.957795 | ostacoli: -114.267657 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.047474
+
+Step: 816 | Rwd: -186.64 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -532.271881 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.632155
+
+Step: 492 | Rwd: 3.78 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -332.806133 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.590599
+
+Step: 553 | Rwd: -65.94 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -360.184245 | ostacoli: -40.961093 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.201131
+
+Step: 608 | Rwd: -83.68 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -392.860682 | ostacoli: -25.953978 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.135768
+
+Step: 699 | Rwd: -715.97 | Distanza goal: 148.48 | Motivo: Schianto a terra
+azioni: -456.993985 | ostacoli: -0.642944 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.667545
+
+Step: 54 | Rwd: -336.23 | Distanza goal: 849.77 | Motivo: Deviazione eccessiva
+azioni: -37.230672 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 0.997826
+
+Step: 544 | Rwd: -56.35 | Distanza goal: 1.59 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -380.208069 | ostacoli: -10.768515 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.630404
+
+Step: 584 | Rwd: -61.87 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -396.726585 | ostacoli: -0.917734 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.777267
+
+Step: 568 | Rwd: -59.90 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -392.583077 | ostacoli: -0.809352 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.492302
+
+Step: 606 | Rwd: -86.41 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -418.835285 | ostacoli: -11.588011 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.016259
+
+Step: 647 | Rwd: -103.61 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -439.478672 | ostacoli: -4.900268 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.770342
+
+Step: 739 | Rwd: -180.01 | Distanza goal: 1.32 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -516.367473 | ostacoli: -7.381338 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.736238
+
+Step: 746 | Rwd: -169.71 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -513.808461 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.095562
+
+Step: 664 | Rwd: -122.18 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -467.757103 | ostacoli: -1.268104 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.845433
+
+Step: 559 | Rwd: -57.50 | Distanza goal: 1.48 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -388.737464 | ostacoli: -6.361985 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.596360
+
+Step: 571 | Rwd: -91.76 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -400.314300 | ostacoli: -28.262694 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.818369
+
+Step: 522 | Rwd: 12.71 | Distanza goal: 1.52 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -321.917163 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.630532
+
+Step: 569 | Rwd: -1.62 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -335.583910 | ostacoli: -1.171300 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.134805
+
+Step: 595 | Rwd: -609.62 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -372.804739 | ostacoli: -573.938699 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.123488
+
+Step: 577 | Rwd: -69.87 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -345.926940 | ostacoli: -58.307278 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.363764
+
+Step: 582 | Rwd: -223.70 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -352.967995 | ostacoli: -206.058967 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.322529
+
+Step: 525 | Rwd: 49.97 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -287.806138 | ostacoli: -0.672332 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.444292
+
+Step: 487 | Rwd: 70.39 | Distanza goal: 1.24 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -264.471005 | ostacoli: -0.136517 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.995259
+
+Step: 600 | Rwd: 16.20 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -324.906568 | ostacoli: -1.413741 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.517804
+
+Step: 573 | Rwd: 2.36 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -316.092266 | ostacoli: -17.457889 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.911139
+
+Step: 603 | Rwd: -632.20 | Distanza goal: 28.52 | Motivo: Collisione ostacolo
+azioni: -321.898075 | ostacoli: -46.888978 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.583142
+
+Step: 593 | Rwd: -29.45 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -314.953990 | ostacoli: -56.648704 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.151212
+
+Step: 706 | Rwd: -52.15 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -381.887665 | ostacoli: -17.134598 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.876555
+
+Step: 836 | Rwd: -112.19 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -463.922860 | ostacoli: -2.649883 | posizione: 0.000000 | velocita: 0.000000 | progresso: 54.380579
+
+Step: 493 | Rwd: 64.22 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -272.079248 | ostacoli: -0.087130 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.383357
+
+Step: 505 | Rwd: 54.98 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -282.452705 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.434938
+
+Step: 580 | Rwd: -22.91 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -317.100024 | ostacoli: -43.946658 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.137732
+
+Step: 606 | Rwd: 11.16 | Distanza goal: 1.51 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -333.389620 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.552014
+
+Step: 576 | Rwd: 21.65 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -313.292157 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.942306
+
+Step: 581 | Rwd: -648.36 | Distanza goal: 148.02 | Motivo: Deviazione eccessiva
+azioni: -328.209458 | ostacoli: -59.552969 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.399174
+
+Step: 658 | Rwd: -133.78 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -376.835054 | ostacoli: -100.121528 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.178456
+
+Step: 708 | Rwd: -67.74 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -401.128866 | ostacoli: -9.895684 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.280142
+
+Step: 73 | Rwd: -456.14 | Distanza goal: 679.64 | Motivo: Collisione ostacolo
+azioni: -37.032741 | ostacoli: -122.318630 | posizione: 0.000000 | velocita: 0.000000 | progresso: 3.210271
+
+Step: 481 | Rwd: 84.80 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -238.236288 | ostacoli: -12.002483 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.039883
+
+Step: 482 | Rwd: 86.67 | Distanza goal: 1.50 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -239.065916 | ostacoli: -8.489099 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.222269
+
+Step: 487 | Rwd: 82.24 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -252.043307 | ostacoli: -0.596281 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.876712
+
+Step: 577 | Rwd: 35.98 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -297.384613 | ostacoli: -2.229508 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.598638
+
+Step: 520 | Rwd: 68.14 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -261.122637 | ostacoli: -7.388255 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.651114
+
+Step: 579 | Rwd: 45.50 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -294.183185 | ostacoli: -3.331267 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.012525
+
+Step: 571 | Rwd: -19.57 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -290.544520 | ostacoli: -63.336042 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.312804
+
+Step: 559 | Rwd: 25.59 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -288.776594 | ostacoli: -20.013742 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.376349
+
+Step: 120 | Rwd: -382.80 | Distanza goal: 636.49 | Motivo: Collisione ostacolo
+azioni: -61.259348 | ostacoli: -30.808049 | posizione: 0.000000 | velocita: 0.000000 | progresso: 9.270023
+
+Step: 527 | Rwd: 29.30 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -284.821161 | ostacoli: -20.643344 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.761975
+
+Step: 554 | Rwd: -593.70 | Distanza goal: 50.98 | Motivo: Collisione ostacolo
+azioni: -298.841272 | ostacoli: -31.221724 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.366543
+
+Step: 526 | Rwd: 60.55 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -274.106809 | ostacoli: -4.530064 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.188846
+
+Step: 614 | Rwd: 15.79 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -319.449529 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.238693
+
+Step: 665 | Rwd: 6.31 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -337.584266 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.892629
+
+Step: 654 | Rwd: -1523.36 | Distanza goal: 12.90 | Motivo: Schianto a terra
+azioni: -371.787619 | ostacoli: -889.589321 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.013141
+
+Step: 717 | Rwd: 290.08 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -55.128860 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.206614
+
+Step: 207 | Rwd: -300.06 | Distanza goal: 438.73 | Motivo: Deviazione eccessiva
+azioni: -16.105022 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 16.048735
+
+Step: 759 | Rwd: 287.27 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -58.502058 | ostacoli: -2.096570 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.870206
+
+Step: 54 | Rwd: -357.01 | Distanza goal: 698.09 | Motivo: Collisione ostacolo
+azioni: -25.897303 | ostacoli: -33.333198 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.225298
+
+Step: 502 | Rwd: 106.70 | Distanza goal: 1.30 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -229.525368 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.227838
+
+Step: 480 | Rwd: 115.50 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -220.143235 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.647300
+
+Step: 540 | Rwd: 85.88 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -251.967604 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.849619
+
+Step: 591 | Rwd: 70.95 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -267.505887 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.456573
+
+Step: 551 | Rwd: 62.37 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.385176 | ostacoli: -29.839352 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.597826
+
+Step: 611 | Rwd: 50.64 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -282.016870 | ostacoli: -6.946065 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.603599
+
+Step: 585 | Rwd: 38.94 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -275.736936 | ostacoli: -21.571552 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.243765
+
+Step: 578 | Rwd: 76.48 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -259.110876 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.594149
+
+Step: 63 | Rwd: -370.59 | Distanza goal: 698.28 | Motivo: Collisione ostacolo
+azioni: -34.443885 | ostacoli: -38.447078 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.300652
+
+Step: 553 | Rwd: 29.17 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -304.986724 | ostacoli: -5.918136 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.079850
+
+Step: 534 | Rwd: 39.02 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -291.321025 | ostacoli: -5.642195 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.987447
+
+Step: 564 | Rwd: 28.70 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -308.068683 | ostacoli: -1.095528 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.862392
+
+Step: 554 | Rwd: 48.78 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -287.210957 | ostacoli: -0.027232 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.017770
+
+Step: 550 | Rwd: 19.24 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -306.383603 | ostacoli: -12.813119 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.436991
+
+Step: 746 | Rwd: -73.01 | Distanza goal: 0.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -413.736688 | ostacoli: -9.840390 | posizione: 0.000000 | velocita: 0.000000 | progresso: 50.567992
+
+Step: 490 | Rwd: -637.36 | Distanza goal: 42.13 | Motivo: Collisione ostacolo
+azioni: -318.649541 | ostacoli: -53.506537 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.798337
+
+Step: 522 | Rwd: -5.19 | Distanza goal: 1.51 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -339.849515 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.660768
+
+Step: 488 | Rwd: 25.36 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -308.484704 | ostacoli: -2.657272 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.499857
+
+Step: 543 | Rwd: -10.74 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -346.843202 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.104549
+
+Step: 559 | Rwd: -14.63 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -341.588678 | ostacoli: -12.276450 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.231812
+
+Step: 635 | Rwd: -678.88 | Distanza goal: 87.09 | Motivo: Schianto a terra
+azioni: -400.008828 | ostacoli: -17.790030 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.917781
+
+Step: 619 | Rwd: -55.11 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -396.007810 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.901216
+
+Step: 684 | Rwd: -189.55 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -436.578115 | ostacoli: -90.417707 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.448393
+
+Step: 549 | Rwd: -18.81 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -353.362277 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.551978
+
+Step: 317 | Rwd: -438.27 | Distanza goal: 386.65 | Motivo: Deviazione eccessiva
+azioni: -159.115175 | ostacoli: -0.210208 | posizione: 0.000000 | velocita: 0.000000 | progresso: 21.057863
+
+Step: 408 | Rwd: -469.20 | Distanza goal: 190.70 | Motivo: Deviazione eccessiva
+azioni: -197.094645 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 27.890537
+
+Step: 498 | Rwd: 83.57 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -251.528398 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.102182
+
+Step: 500 | Rwd: 86.77 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -249.935747 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.704935
+
+Step: 540 | Rwd: 65.96 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -269.390497 | ostacoli: -0.025643 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.373674
+
+Step: 690 | Rwd: 0.18 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -341.089763 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.269302
+
+Step: 650 | Rwd: 21.26 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -326.219214 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.478760
+
+Step: 458 | Rwd: 110.30 | Distanza goal: 1.21 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -223.498016 | ostacoli: -0.133259 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.934289
+
+Step: 528 | Rwd: -193.42 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -258.995524 | ostacoli: -270.018084 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.590844
+
+Step: 557 | Rwd: 69.71 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -267.422083 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.133634
+
+Step: 583 | Rwd: 0.55 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -284.376086 | ostacoli: -50.842278 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.768303
+
+Step: 595 | Rwd: 49.14 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -294.285641 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.422028
+
+Step: 604 | Rwd: 58.77 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -285.430085 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.197811
+
+Step: 611 | Rwd: 53.64 | Distanza goal: 1.63 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -290.672294 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.308245
+
+Step: 655 | Rwd: 34.49 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -310.445226 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.940077
+
+Step: 477 | Rwd: 104.72 | Distanza goal: 1.46 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -229.976535 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.699239
+
+Step: 495 | Rwd: 99.26 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -237.500309 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.755566
+
+Step: 510 | Rwd: 108.76 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -228.208933 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.968276
+
+Step: 554 | Rwd: -570.71 | Distanza goal: 44.32 | Motivo: Collisione ostacolo
+azioni: -271.960550 | ostacoli: -35.440400 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.691268
+
+Step: 589 | Rwd: 68.63 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -275.435900 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.064257
+
+Step: 583 | Rwd: 57.96 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -279.451919 | ostacoli: -5.389469 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.797268
+
+Step: 754 | Rwd: -13.84 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -361.311355 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.469015
+
+Step: 830 | Rwd: -652.31 | Distanza goal: 115.08 | Motivo: Deviazione eccessiva
+azioni: -399.664578 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.354694
+
+Step: 458 | Rwd: 130.18 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -203.702210 | ostacoli: -0.098745 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.977847
+
+Step: 511 | Rwd: 84.40 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -241.281447 | ostacoli: -11.997154 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.679153
+
+Step: 504 | Rwd: 89.97 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -230.789632 | ostacoli: -17.455073 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.213767
+
+Step: 511 | Rwd: 96.29 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -238.834581 | ostacoli: -2.535967 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.658718
+
+Step: 618 | Rwd: 60.60 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -282.241947 | ostacoli: -1.020940 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.862009
+
+Step: 628 | Rwd: 55.11 | Distanza goal: 1.59 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -291.371488 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.480370
+
+Step: 695 | Rwd: -580.95 | Distanza goal: 104.71 | Motivo: Deviazione eccessiva
+azioni: -326.301972 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.355363
+
+Step: 782 | Rwd: -793.14 | Distanza goal: 63.69 | Motivo: Schianto a terra
+azioni: -361.121288 | ostacoli: -169.997874 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.974188
+
+Step: 574 | Rwd: 61.62 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -266.817074 | ostacoli: -9.709781 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.145387
+
+Step: 510 | Rwd: 56.00 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -267.653326 | ostacoli: -11.255062 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.911301
+
+Step: 547 | Rwd: -84.37 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -288.452911 | ostacoli: -130.312297 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.393795
+
+Step: 578 | Rwd: 29.76 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -313.470384 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.227924
+
+Step: 616 | Rwd: 18.28 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -320.358813 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.637748
+
+Step: 604 | Rwd: -40.32 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -326.364069 | ostacoli: -56.025559 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.071906
+
+Step: 628 | Rwd: 12.30 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -334.119535 | ostacoli: -0.336704 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.757758
+
+Step: 698 | Rwd: -42.42 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -378.769688 | ostacoli: -10.121929 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.467865
+
+Step: 208 | Rwd: -389.09 | Distanza goal: 409.18 | Motivo: Deviazione eccessiva
+azioni: -103.442001 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 14.352856
+
+Step: 528 | Rwd: 67.59 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -265.274032 | ostacoli: -3.734984 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.596171
+
+Step: 505 | Rwd: 81.75 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -251.033386 | ostacoli: -1.260704 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.046776
+
+Step: 524 | Rwd: 73.10 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -265.367215 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.470608
+
+Step: 561 | Rwd: 51.60 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -284.045955 | ostacoli: -0.030445 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.681129
+
+Step: 677 | Rwd: -1.53 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -339.105073 | ostacoli: -3.161916 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.741230
+
+Step: 704 | Rwd: -28.31 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -353.802060 | ostacoli: -16.708107 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.200151
+
+Step: 794 | Rwd: -82.79 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -401.612627 | ostacoli: -30.711196 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.538577
+
+Step: 655 | Rwd: -79.97 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -330.207203 | ostacoli: -87.085224 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.318459
+
+Step: 525 | Rwd: 7.64 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -302.820025 | ostacoli: -25.616306 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.071387
+
+Step: 527 | Rwd: 29.18 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -310.208862 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.392725
+
+Step: 582 | Rwd: -19.75 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -341.084328 | ostacoli: -15.681433 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.018859
+
+Step: 624 | Rwd: -18.97 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -362.139545 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.165452
+
+Step: 564 | Rwd: 10.69 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -326.457115 | ostacoli: -3.037520 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.185286
+
+Step: 626 | Rwd: -21.30 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -363.261160 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.957354
+
+Step: 720 | Rwd: -435.95 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -423.652702 | ostacoli: -361.960095 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.665880
+
+Step: 464 | Rwd: 99.14 | Distanza goal: 1.58 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -234.401819 | ostacoli: -1.052526 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.590922
+
+Step: 498 | Rwd: 83.82 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -252.873373 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.698072
+
+Step: 472 | Rwd: 93.06 | Distanza goal: 1.58 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.052816 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.112783
+
+Step: 526 | Rwd: 9.82 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -267.059191 | ostacoli: -59.051501 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.929838
+
+Step: 484 | Rwd: 78.87 | Distanza goal: 1.35 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -243.071335 | ostacoli: -13.138577 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.080728
+
+Step: 565 | Rwd: 51.76 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -283.963623 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.723862
+
+Step: 621 | Rwd: 33.19 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -309.583558 | ostacoli: -1.038424 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.808660
+
+Step: 744 | Rwd: -655.79 | Distanza goal: 133.68 | Motivo: Deviazione eccessiva
+azioni: -380.586512 | ostacoli: -18.593135 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.391854
+
+Step: 586 | Rwd: 33.69 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -291.007478 | ostacoli: -11.214373 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.907635
+
+Step: 400 | Rwd: -574.93 | Distanza goal: 193.47 | Motivo: Collisione ostacolo
+azioni: -198.423484 | ostacoli: -102.807672 | posizione: 0.000000 | velocita: 0.000000 | progresso: 26.304000
+
+Step: 491 | Rwd: 102.62 | Distanza goal: 1.52 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -232.335521 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.959068
+
+Step: 501 | Rwd: 87.44 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -236.772565 | ostacoli: -11.399212 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.608998
+
+Step: 537 | Rwd: 66.80 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -250.883640 | ostacoli: -16.655347 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.335914
+
+Step: 525 | Rwd: 70.82 | Distanza goal: 1.69 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -262.488570 | ostacoli: -5.690862 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.998065
+
+Step: 593 | Rwd: -40.19 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -293.795004 | ostacoli: -82.642409 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.246169
+
+Step: 560 | Rwd: 257.09 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -79.431501 | ostacoli: -3.725376 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.248782
+
+Step: 770 | Rwd: -29.59 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -376.589735 | ostacoli: -0.961508 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.961710
+
+Step: 565 | Rwd: 260.20 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -80.216210 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.411581
+
+Step: 519 | Rwd: 261.85 | Distanza goal: 1.32 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -74.018740 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.865314
+
+Step: 522 | Rwd: 61.88 | Distanza goal: 1.58 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -261.004473 | ostacoli: -13.086942 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.975742
+
+Step: 563 | Rwd: 51.21 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -280.436564 | ostacoli: -3.654738 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.306248
+
+Step: 523 | Rwd: 85.23 | Distanza goal: 1.39 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -249.636859 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.870803
+
+Step: 540 | Rwd: 66.45 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -267.992766 | ostacoli: -0.240988 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.680179
+
+Step: 575 | Rwd: 51.77 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -274.598808 | ostacoli: -16.381507 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.751716
+
+Step: 634 | Rwd: 18.13 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -303.096939 | ostacoli: -16.614017 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.836052
+
+Step: 632 | Rwd: 19.23 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -300.847711 | ostacoli: -17.799386 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.877428
+
+Step: 612 | Rwd: -69.69 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -306.632726 | ostacoli: -98.697549 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.635508
+
+Step: 530 | Rwd: 81.63 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -256.552851 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.181858
+
+Step: 457 | Rwd: 119.40 | Distanza goal: 1.51 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -204.454561 | ostacoli: -9.842424 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.697248
+
+Step: 461 | Rwd: 126.30 | Distanza goal: 1.43 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -207.758075 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.055271
+
+Step: 512 | Rwd: -12.63 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -239.585857 | ostacoli: -109.619560 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.579554
+
+Step: 551 | Rwd: 30.06 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -245.091417 | ostacoli: -61.821467 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.968194
+
+Step: 582 | Rwd: 21.98 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -268.242278 | ostacoli: -48.006916 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.232997
+
+Step: 661 | Rwd: 46.95 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -298.136587 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.084698
+
+Step: 754 | Rwd: 25.28 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -328.811756 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 54.088811
+
+Step: 61 | Rwd: -325.01 | Distanza goal: 796.00 | Motivo: Deviazione eccessiva
+azioni: -26.432680 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 1.420440
+
+Step: 499 | Rwd: 85.05 | Distanza goal: 1.16 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -215.457185 | ostacoli: -33.712175 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.224193
+
+Step: 485 | Rwd: 119.34 | Distanza goal: 1.52 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -211.348837 | ostacoli: -3.584385 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.270172
+
+Step: 553 | Rwd: 94.61 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.409571 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.017641
+
+Step: 565 | Rwd: 85.78 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -253.660384 | ostacoli: -0.761604 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.203182
+
+Step: 538 | Rwd: -84.86 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.707036 | ostacoli: -175.911602 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.755515
+
+Step: 637 | Rwd: 64.13 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -281.153907 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.280640
+
+Step: 693 | Rwd: 42.97 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -302.439270 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.409563
+
+Step: 763 | Rwd: -15.10 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -328.349106 | ostacoli: -36.071788 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.324897
+
+Step: 402 | Rwd: -460.69 | Distanza goal: 210.13 | Motivo: Deviazione eccessiva
+azioni: -187.746406 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 27.059310
+
+Step: 540 | Rwd: 77.95 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -256.008424 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.956040
+
+Step: 520 | Rwd: 89.11 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -244.768689 | ostacoli: -2.670324 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.553453
+
+Step: 609 | Rwd: 29.18 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -292.346344 | ostacoli: -13.062338 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.584542
+
+Step: 591 | Rwd: 45.39 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -275.235583 | ostacoli: -14.008414 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.636198
+
+Step: 581 | Rwd: 44.53 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -277.323618 | ostacoli: -16.160296 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.014011
+
+Step: 630 | Rwd: 14.40 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -290.612716 | ostacoli: -36.603514 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.616979
+
+Step: 455 | Rwd: 94.86 | Distanza goal: 1.53 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -239.015149 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.877045
+
+Step: 491 | Rwd: 82.09 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -254.804433 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.894028
+
+Step: 472 | Rwd: 90.18 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -244.831973 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.008712
+
+Step: 519 | Rwd: 66.20 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -270.703190 | ostacoli: -1.421012 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.320927
+
+Step: 546 | Rwd: 59.00 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -275.929112 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.929464
+
+Step: 602 | Rwd: 19.27 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -320.387156 | ostacoli: -0.759659 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.420176
+
+Step: 590 | Rwd: -312.96 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -320.147139 | ostacoli: -332.451673 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.638654
+
+Step: 731 | Rwd: -38.86 | Distanza goal: 1.64 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -373.369252 | ostacoli: -8.366718 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.875510
+
+Step: 639 | Rwd: 1.84 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -337.218287 | ostacoli: -2.199581 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.259605
+
+Step: 465 | Rwd: 49.39 | Distanza goal: 1.15 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -284.701106 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.086697
+
+Step: 576 | Rwd: -16.22 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -355.544809 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.323276
+
+Step: 604 | Rwd: -29.00 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -368.856604 | ostacoli: -2.667332 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.526732
+
+Step: 614 | Rwd: -42.84 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -385.977957 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.134852
+
+Step: 663 | Rwd: -80.14 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -419.429459 | ostacoli: -3.047362 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.340069
+
+Step: 684 | Rwd: -73.04 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -416.101633 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.063640
+
+Step: 660 | Rwd: -947.22 | Distanza goal: 104.58 | Motivo: Deviazione eccessiva
+azioni: -410.800446 | ostacoli: -274.934659 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.515342
+
+Step: 460 | Rwd: 105.11 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -228.978783 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.093139
+
+Step: 479 | Rwd: 101.57 | Distanza goal: 1.53 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -233.130427 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.703377
+
+Step: 553 | Rwd: 56.52 | Distanza goal: 1.38 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -274.371192 | ostacoli: -8.365872 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.257578
+
+Step: 527 | Rwd: 77.85 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -260.810243 | ostacoli: -0.003559 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.659228
+
+Step: 587 | Rwd: 51.47 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -292.139912 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.608859
+
+Step: 694 | Rwd: -725.00 | Distanza goal: 3.99 | Motivo: Schianto a terra
+azioni: -344.543506 | ostacoli: -129.961322 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.501140
+
+Step: 706 | Rwd: -70.94 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -350.158088 | ostacoli: -67.520544 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.741775
+
+Step: 708 | Rwd: -2.84 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -347.950250 | ostacoli: -0.008610 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.118540
+
+Step: 500 | Rwd: 85.58 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -250.725701 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.308582
+
+Step: 400 | Rwd: -474.25 | Distanza goal: 271.99 | Motivo: Deviazione eccessiva
+azioni: -188.147072 | ostacoli: -12.063532 | posizione: 0.000000 | velocita: 0.000000 | progresso: 25.965573
+
+Step: 478 | Rwd: 99.90 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -234.774407 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.678844
+
+Step: 456 | Rwd: 103.90 | Distanza goal: 0.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -221.367288 | ostacoli: -8.475390 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.741646
+
+Step: 526 | Rwd: -176.05 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -252.416758 | ostacoli: -258.973622 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.343218
+
+Step: 497 | Rwd: 89.57 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -232.930579 | ostacoli: -13.110482 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.607961
+
+Step: 561 | Rwd: 67.76 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -268.857081 | ostacoli: -4.975584 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.589468
+
+Step: 552 | Rwd: 72.70 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -262.808683 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.510062
+
+Step: 191 | Rwd: -383.40 | Distanza goal: 437.58 | Motivo: Deviazione eccessiva
+azioni: -96.331272 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 12.928993
+
+Step: 491 | Rwd: 82.26 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -252.740458 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.997615
+
+Step: 511 | Rwd: 76.05 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -260.982887 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.028091
+
+Step: 506 | Rwd: 58.98 | Distanza goal: 1.58 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -264.013307 | ostacoli: -11.363800 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.357364
+
+Step: 526 | Rwd: 37.98 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -273.514991 | ostacoli: -24.526642 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.023007
+
+Step: 627 | Rwd: 16.76 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -325.924380 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.682730
+
+Step: 635 | Rwd: 13.90 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -328.921340 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.822058
+
+Step: 610 | Rwd: 2.16 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -318.133087 | ostacoli: -19.696301 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.987737
+
+Step: 605 | Rwd: 41.42 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -303.217308 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.637899
+
+Step: 409 | Rwd: -483.65 | Distanza goal: 208.21 | Motivo: Deviazione eccessiva
+azioni: -211.503090 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 27.855505
+
+Step: 529 | Rwd: 52.54 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -272.768660 | ostacoli: -8.979118 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.285617
+
+Step: 541 | Rwd: 64.07 | Distanza goal: 1.06 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -274.366774 | ostacoli: -0.594595 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.028544
+
+Step: 552 | Rwd: 34.43 | Distanza goal: 1.24 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -282.858380 | ostacoli: -21.938419 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.225992
+
+Step: 549 | Rwd: 66.39 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -274.759220 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.146336
+
+Step: 623 | Rwd: 33.03 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -310.361882 | ostacoli: -0.407552 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.799088
+
+Step: 744 | Rwd: -26.71 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -375.072159 | ostacoli: -0.068652 | posizione: 0.000000 | velocita: 0.000000 | progresso: 48.429764
+
+Step: 482 | Rwd: -65.37 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -398.976484 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.604420
+
+Step: 481 | Rwd: -56.79 | Distanza goal: 1.39 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -391.418578 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.625275
+
+Step: 483 | Rwd: -60.57 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -395.516254 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.949214
+
+Step: 523 | Rwd: -100.07 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -431.717445 | ostacoli: -2.392036 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.039984
+
+Step: 555 | Rwd: -108.81 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -445.812309 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.005963
+
+Step: 576 | Rwd: -146.90 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -473.529187 | ostacoli: -11.475942 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.102261
+
+Step: 601 | Rwd: -156.29 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -492.440522 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.152570
+
+Step: 580 | Rwd: -135.27 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -473.930665 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.663733
+
+Step: 565 | Rwd: -128.11 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -463.189744 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.080722
+
+Step: 523 | Rwd: 81.31 | Distanza goal: 1.43 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -257.794144 | ostacoli: -0.252084 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.353375
+
+Step: 555 | Rwd: 62.44 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -275.048687 | ostacoli: -0.529962 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.019869
+
+Step: 562 | Rwd: -3.24 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -273.472418 | ostacoli: -69.452465 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.680921
+
+Step: 590 | Rwd: 13.02 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -291.365929 | ostacoli: -32.223285 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.607614
+
+Step: 643 | Rwd: -41.69 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -317.954711 | ostacoli: -65.261966 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.528512
+
+Step: 614 | Rwd: -4.50 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -302.904730 | ostacoli: -39.842122 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.246609
+
+Step: 708 | Rwd: -22.13 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -355.071854 | ostacoli: -13.888423 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.831337
+
+Step: 203 | Rwd: -406.98 | Distanza goal: 330.17 | Motivo: Deviazione eccessiva
+azioni: -124.271432 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 17.290522
+
+Step: 525 | Rwd: 13.91 | Distanza goal: 1.69 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -320.689449 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.594576
+
+Step: 524 | Rwd: 19.89 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -311.107111 | ostacoli: -3.080489 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.079795
+
+Step: 583 | Rwd: -12.46 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -356.066364 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.604876
+
+Step: 627 | Rwd: -89.66 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -373.954721 | ostacoli: -51.535017 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.833380
+
+Step: 694 | Rwd: -202.15 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -421.527153 | ostacoli: -121.627471 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.001348
+
+Step: 778 | Rwd: -287.03 | Distanza goal: 1.48 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -488.111391 | ostacoli: -136.783411 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.868214
+
+Step: 579 | Rwd: -17.67 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -349.019083 | ostacoli: -6.478549 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.825606
+
+Step: 870 | Rwd: -932.23 | Distanza goal: 104.77 | Motivo: Deviazione eccessiva
+azioni: -525.075106 | ostacoli: -149.733678 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.581922
+
+Step: 533 | Rwd: -199.01 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -284.640168 | ostacoli: -250.973846 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.606417
+
+Step: 557 | Rwd: 12.80 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -278.929915 | ostacoli: -43.529305 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.263070
+
+Step: 119 | Rwd: -375.08 | Distanza goal: 634.77 | Motivo: Collisione ostacolo
+azioni: -60.033691 | ostacoli: -24.220070 | posizione: 0.000000 | velocita: 0.000000 | progresso: 9.173278
+
+Step: 55 | Rwd: -368.51 | Distanza goal: 695.46 | Motivo: Collisione ostacolo
+azioni: -34.912566 | ostacoli: -35.964156 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.364634
+
+Step: 526 | Rwd: 6.91 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -323.690668 | ostacoli: -7.222667 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.827706
+
+Step: 538 | Rwd: -27.62 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -337.873962 | ostacoli: -24.180280 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.437363
+
+Step: 562 | Rwd: -10.05 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -349.184742 | ostacoli: -1.679363 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.813797
+
+Step: 613 | Rwd: -47.32 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -380.125910 | ostacoli: -0.578908 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.380961
+
+Step: 610 | Rwd: -51.70 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -380.785446 | ostacoli: -10.209498 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.292341
+
+Step: 785 | Rwd: -786.33 | Distanza goal: 37.65 | Motivo: Collisione ostacolo
+azioni: -488.604035 | ostacoli: -47.209776 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.488166
+
+Step: 61 | Rwd: -345.86 | Distanza goal: 709.91 | Motivo: Deviazione eccessiva
+azioni: -47.507967 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 1.646237
+
+Step: 537 | Rwd: -78.69 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -417.104332 | ostacoli: -0.557986 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.974921
+
+Step: 479 | Rwd: -36.73 | Distanza goal: 1.69 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -372.067169 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.334820
+
+Step: 548 | Rwd: -91.05 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -418.701030 | ostacoli: -13.034404 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.686742
+
+Step: 531 | Rwd: -82.84 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -417.205971 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.363638
+
+Step: 558 | Rwd: -97.20 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -431.751864 | ostacoli: -5.886985 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.434471
+
+Step: 528 | Rwd: -79.42 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -414.423400 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.002004
+
+Step: 779 | Rwd: -1064.69 | Distanza goal: 44.90 | Motivo: Schianto a terra
+azioni: -602.706209 | ostacoli: -199.752038 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.765017
+
+Step: 667 | Rwd: -231.76 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -516.890428 | ostacoli: -57.344595 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.479231
+
+Step: 466 | Rwd: -720.82 | Distanza goal: 314.98 | Motivo: Collisione ostacolo
+azioni: -291.634937 | ostacoli: -161.986713 | posizione: 0.000000 | velocita: 0.000000 | progresso: 32.802424
+
+Step: 481 | Rwd: 43.28 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -291.150785 | ostacoli: -1.228721 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.658110
+
+Step: 466 | Rwd: 48.34 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -286.150812 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.487683
+
+Step: 522 | Rwd: 24.34 | Distanza goal: 1.34 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -314.240348 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.576454
+
+Step: 503 | Rwd: 34.75 | Distanza goal: 1.41 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -302.630670 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.380052
+
+Step: 541 | Rwd: -7.69 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -326.914710 | ostacoli: -15.390673 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.617636
+
+Step: 717 | Rwd: -96.28 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -430.370334 | ostacoli: -8.936102 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.030108
+
+Step: 67 | Rwd: -433.21 | Distanza goal: 690.62 | Motivo: Collisione ostacolo
+azioni: -42.599262 | ostacoli: -93.318553 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.711126
+
+Step: 200 | Rwd: -407.88 | Distanza goal: 332.37 | Motivo: Deviazione eccessiva
+azioni: -125.260651 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 17.384080
+
+Step: 458 | Rwd: 48.26 | Distanza goal: 1.60 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -285.103839 | ostacoli: -0.561268 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.927345
+
+Step: 518 | Rwd: -1.93 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -336.576818 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.650669
+
+Step: 595 | Rwd: -132.77 | Distanza goal: 1.46 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -371.769200 | ostacoli: -103.589457 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.592684
+
+Step: 564 | Rwd: -22.69 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -360.417126 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.729992
+
+Step: 607 | Rwd: -48.73 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -378.298280 | ostacoli: -14.649923 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.217944
+
+Step: 706 | Rwd: -89.38 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -434.686681 | ostacoli: -3.811596 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.115460
+
+Step: 620 | Rwd: -36.06 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -378.050036 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.985510
+
+Step: 486 | Rwd: 68.16 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -266.233957 | ostacoli: -0.488734 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.880915
+
+Step: 501 | Rwd: 56.83 | Distanza goal: 1.03 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -271.771957 | ostacoli: -7.136346 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.736403
+
+Step: 520 | Rwd: 36.23 | Distanza goal: 0.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -293.496622 | ostacoli: -9.358779 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.084514
+
+Step: 565 | Rwd: 19.82 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -320.619207 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.442801
+
+Step: 587 | Rwd: -27.02 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -331.919520 | ostacoli: -33.165084 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.067955
+
+Step: 612 | Rwd: 4.43 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -338.270250 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.700246
+
+Step: 690 | Rwd: -40.76 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -385.353679 | ostacoli: -0.550343 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.140881
+
+Step: 476 | Rwd: -15.10 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -349.883414 | ostacoli: -0.000139 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.779252
+
+Step: 462 | Rwd: -4.93 | Distanza goal: 1.16 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -338.963945 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.033487
+
+Step: 510 | Rwd: -32.12 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -368.772074 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.653237
+
+Step: 481 | Rwd: -22.00 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -349.398327 | ostacoli: -8.237216 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.635878
+
+Step: 556 | Rwd: -70.87 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -404.739945 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.869488
+
+Step: 606 | Rwd: -104.70 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -445.824883 | ostacoli: -1.390371 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.519382
+
+Step: 544 | Rwd: -59.93 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -396.127213 | ostacoli: -0.271384 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.464223
+
+Step: 690 | Rwd: -172.97 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -510.993251 | ostacoli: -6.939569 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.965371
+
+Step: 483 | Rwd: -12.62 | Distanza goal: 1.45 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -348.962792 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.344214
+
+Step: 510 | Rwd: 20.39 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -312.019617 | ostacoli: -2.487807 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.893297
+
+Step: 536 | Rwd: 15.80 | Distanza goal: 1.45 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -323.977667 | ostacoli: -0.018616 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.800932
+
+Step: 499 | Rwd: 38.21 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -299.029660 | ostacoli: -0.107650 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.346365
+
+Step: 533 | Rwd: 22.54 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -312.273827 | ostacoli: -0.000009 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.809926
+
+Step: 550 | Rwd: 1.74 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -333.452638 | ostacoli: -0.348835 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.545093
+
+Step: 582 | Rwd: -328.09 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -365.979276 | ostacoli: -301.424931 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.318294
+
+Step: 672 | Rwd: -64.14 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -410.838693 | ostacoli: -0.000054 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.703100
+
+Step: 526 | Rwd: -25.81 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -365.090990 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.284346
+
+Step: 511 | Rwd: -39.34 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -358.904926 | ostacoli: -17.038717 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.600581
+
+Step: 524 | Rwd: -29.99 | Distanza goal: 1.32 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -364.570495 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.583998
+
+Step: 557 | Rwd: -51.98 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -383.252011 | ostacoli: -8.401242 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.677445
+
+Step: 512 | Rwd: -15.22 | Distanza goal: 1.69 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -348.922772 | ostacoli: -0.329029 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.032557
+
+Step: 590 | Rwd: -141.20 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -410.696127 | ostacoli: -72.683845 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.180436
+
+Step: 665 | Rwd: -155.70 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -461.875579 | ostacoli: -36.372286 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.552853
+
+Step: 737 | Rwd: -189.94 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -507.792348 | ostacoli: -31.336033 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.192492
+
+Step: 591 | Rwd: -133.51 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -410.273094 | ostacoli: -65.471194 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.230355
+
+Step: 207 | Rwd: -459.18 | Distanza goal: 430.91 | Motivo: Deviazione eccessiva
+azioni: -175.508505 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 16.324655
+
+Step: 457 | Rwd: -60.39 | Distanza goal: 0.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -394.061605 | ostacoli: -0.273394 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.941146
+
+Step: 458 | Rwd: -64.90 | Distanza goal: 1.45 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -398.879928 | ostacoli: -0.116509 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.098228
+
+Step: 454 | Rwd: -55.15 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -389.005602 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.857965
+
+Step: 487 | Rwd: -79.83 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -415.437325 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.610574
+
+Step: 550 | Rwd: -235.63 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -470.295970 | ostacoli: -105.277537 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.940526
+
+Step: 647 | Rwd: -220.17 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -563.112715 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.940362
+
+Step: 202 | Rwd: -444.71 | Distanza goal: 322.68 | Motivo: Deviazione eccessiva
+azioni: -162.390333 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 17.684749
+
+Step: 468 | Rwd: -42.18 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -376.570952 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.387374
+
+Step: 539 | Rwd: -95.54 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -433.516768 | ostacoli: -1.024088 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.998100
+
+Step: 561 | Rwd: -143.41 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -450.093079 | ostacoli: -27.558001 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.241903
+
+Step: 647 | Rwd: -183.89 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -516.633296 | ostacoli: -0.777127 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.523664
+
+Step: 604 | Rwd: -206.14 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -495.002137 | ostacoli: -53.266176 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.128335
+
+Step: 595 | Rwd: -144.19 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -480.207209 | ostacoli: -0.001918 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.016845
+
+Step: 687 | Rwd: -215.95 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -557.913099 | ostacoli: -3.035577 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.994228
+
+Step: 599 | Rwd: -145.93 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -481.526921 | ostacoli: -3.729574 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.328926
+
+Step: 495 | Rwd: -289.57 | Distanza goal: 1.36 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -626.416009 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.846515
+
+Step: 477 | Rwd: -275.49 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -604.947603 | ostacoli: -5.539842 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.994703
+
+Step: 583 | Rwd: -399.86 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -736.947401 | ostacoli: -1.235580 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.326921
+
+Step: 611 | Rwd: -438.82 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -772.412131 | ostacoli: -7.060049 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.649156
+
+Step: 678 | Rwd: -504.02 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -851.125489 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.100877
+
+Step: 625 | Rwd: -456.21 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -785.179489 | ostacoli: -8.863241 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.829355
+
+Step: 752 | Rwd: -593.14 | Distanza goal: 1.52 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -947.485585 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 54.350160
+
+Step: 479 | Rwd: 53.24 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -282.095837 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.332675
+
+Step: 558 | Rwd: 6.72 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -327.485125 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.202561
+
+Step: 605 | Rwd: -20.68 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -345.600992 | ostacoli: -14.348748 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.273257
+
+Step: 614 | Rwd: -14.50 | Distanza goal: 1.59 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -358.094779 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.592689
+
+Step: 599 | Rwd: -6.41 | Distanza goal: 1.09 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -350.781971 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.369551
+
+Step: 653 | Rwd: -31.64 | Distanza goal: 1.63 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -379.221716 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.584119
+
+Step: 596 | Rwd: -117.12 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -350.553938 | ostacoli: -109.158428 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.590802
+
+Step: 712 | Rwd: -79.67 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -421.274530 | ostacoli: -7.501341 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.107398
+
+Step: 560 | Rwd: 5.68 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -328.579290 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.257650
+
+Step: 481 | Rwd: -1.38 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -292.893322 | ostacoli: -43.916083 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.424873
+
+Step: 524 | Rwd: 24.07 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -314.716828 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.791531
+
+Step: 536 | Rwd: 3.41 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -331.335149 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.742486
+
+Step: 520 | Rwd: -97.30 | Distanza goal: 1.30 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -318.802072 | ostacoli: -113.351445 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.848966
+
+Step: 613 | Rwd: -136.56 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -394.066984 | ostacoli: -79.724933 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.229541
+
+Step: 704 | Rwd: -95.54 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -433.526612 | ostacoli: -4.404807 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.389956
+
+Step: 680 | Rwd: -92.53 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -417.811153 | ostacoli: -15.628603 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.913875
+
+Step: 747 | Rwd: -47.63 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -385.863322 | ostacoli: -12.280217 | posizione: 0.000000 | velocita: 0.000000 | progresso: 50.511282
+
+Step: 486 | Rwd: 84.50 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -249.851556 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.353684
+
+Step: 615 | Rwd: 27.16 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -317.240141 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.396201
+
+Step: 459 | Rwd: 19.61 | Distanza goal: 1.14 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -314.302745 | ostacoli: -0.071738 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.982514
+
+Step: 480 | Rwd: 6.89 | Distanza goal: 1.03 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -328.793781 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.687342
+
+Step: 540 | Rwd: -36.70 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -371.394860 | ostacoli: -0.252174 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.942139
+
+Step: 517 | Rwd: -13.05 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -350.071171 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.018891
+
+Step: 548 | Rwd: -46.28 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -373.346374 | ostacoli: -14.019313 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.088395
+
+Step: 511 | Rwd: -10.06 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -347.057898 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.000396
+
+Step: 574 | Rwd: -54.96 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -390.954850 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.998229
+
+Step: 749 | Rwd: -173.14 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -512.877865 | ostacoli: -10.757550 | posizione: 0.000000 | velocita: 0.000000 | progresso: 50.491097
+
+Step: 507 | Rwd: -20.47 | Distanza goal: 1.49 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -348.518144 | ostacoli: -8.036725 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.088161
+
+Step: 208 | Rwd: -386.17 | Distanza goal: 330.32 | Motivo: Deviazione eccessiva
+azioni: -103.625532 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 17.456464
+
+Step: 492 | Rwd: 92.85 | Distanza goal: 1.54 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.144938 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.990276
+
+Step: 541 | Rwd: 67.72 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -270.144795 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.861426
+
+Step: 581 | Rwd: 53.00 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -280.076189 | ostacoli: -10.049248 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.125016
+
+Step: 579 | Rwd: 50.11 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -285.929407 | ostacoli: -0.047852 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.084963
+
+Step: 689 | Rwd: -674.27 | Distanza goal: 21.24 | Motivo: Schianto a terra
+azioni: -337.354989 | ostacoli: -85.652322 | posizione: 0.000000 | velocita: 0.000000 | progresso: 48.740457
+
+Step: 704 | Rwd: -11.78 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -343.487096 | ostacoli: -10.536867 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.246369
+
+Step: 461 | Rwd: 167.09 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -166.973035 | ostacoli: -0.034374 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.100361
+
+Step: 522 | Rwd: 140.72 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -193.315954 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.033931
+
+Step: 568 | Rwd: 97.85 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -208.348180 | ostacoli: -28.029409 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.226024
+
+Step: 576 | Rwd: 90.06 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -209.945808 | ostacoli: -34.126016 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.134235
+
+Step: 523 | Rwd: 145.72 | Distanza goal: 1.05 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -192.806966 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.530773
+
+Step: 583 | Rwd: 128.85 | Distanza goal: 1.33 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -211.491042 | ostacoli: -2.089975 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.434660
+
+Step: 622 | Rwd: 103.54 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -235.814011 | ostacoli: -4.456250 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.810192
+
+Step: 581 | Rwd: 68.77 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -216.662081 | ostacoli: -50.056974 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.486221
+
+Step: 550 | Rwd: 137.16 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -203.805325 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.963126
+
+Step: 485 | Rwd: 131.73 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -203.568278 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.302003
+
+Step: 485 | Rwd: 134.92 | Distanza goal: 1.64 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -201.576991 | ostacoli: -0.082001 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.582726
+
+Step: 456 | Rwd: 143.60 | Distanza goal: 1.63 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -190.318809 | ostacoli: -0.061693 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.983591
+
+Step: 503 | Rwd: 88.79 | Distanza goal: 1.04 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -212.624669 | ostacoli: -35.085724 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.497502
+
+Step: 530 | Rwd: 119.31 | Distanza goal: 1.51 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -215.675602 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.982575
+
+Step: 519 | Rwd: 117.90 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -212.685135 | ostacoli: -5.392474 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.982338
+
+Step: 572 | Rwd: 55.88 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -249.852702 | ostacoli: -29.237627 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.966848
+
+Step: 60 | Rwd: -320.59 | Distanza goal: 903.28 | Motivo: Deviazione eccessiva
+azioni: -21.147378 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 0.553902
+
+Step: 504 | Rwd: 134.04 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -189.214858 | ostacoli: -11.080857 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.332800
+
+Step: 501 | Rwd: 148.26 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -187.906003 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.169003
+
+Step: 491 | Rwd: 138.22 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -192.454462 | ostacoli: -4.360252 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.031747
+
+Step: 580 | Rwd: 123.58 | Distanza goal: 1.58 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -219.607553 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.191819
+
+Step: 620 | Rwd: 98.98 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -237.496350 | ostacoli: -3.472805 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.949612
+
+Step: 617 | Rwd: 109.98 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -233.288313 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.264396
+
+Step: 560 | Rwd: 124.29 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -213.502645 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.789186
+
+Step: 530 | Rwd: 94.76 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -209.482289 | ostacoli: -31.757774 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.001277
+
+Step: 545 | Rwd: 139.17 | Distanza goal: 1.43 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -201.495675 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.665203
+
+Step: 521 | Rwd: 136.00 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -201.822205 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.820584
+
+Step: 557 | Rwd: 109.62 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -213.748792 | ostacoli: -16.289298 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.654739
+
+Step: 579 | Rwd: 113.35 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -220.016894 | ostacoli: -9.573821 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.939532
+
+Step: 590 | Rwd: 113.57 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -230.122132 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.687626
+
+Step: 640 | Rwd: 97.22 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -247.952401 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.169245
+
+Step: 688 | Rwd: 68.31 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -270.573236 | ostacoli: -6.100407 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.987033
+
+Step: 201 | Rwd: -407.50 | Distanza goal: 446.92 | Motivo: Deviazione eccessiva
+azioni: -123.059787 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 15.556593
+
+Step: 465 | Rwd: 69.44 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -265.498792 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.938674
+
+Step: 521 | Rwd: 22.32 | Distanza goal: 1.44 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -309.480119 | ostacoli: -4.834606 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.638986
+
+Step: 510 | Rwd: -83.89 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -308.439604 | ostacoli: -111.309726 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.861601
+
+Step: 552 | Rwd: 3.44 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -332.078406 | ostacoli: -0.117092 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.633176
+
+Step: 628 | Rwd: -27.62 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -360.946925 | ostacoli: -10.981684 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.306095
+
+Step: 751 | Rwd: -713.10 | Distanza goal: 166.15 | Motivo: Deviazione eccessiva
+azioni: -451.028141 | ostacoli: -5.563616 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.494072
+
+Step: 739 | Rwd: -106.72 | Distanza goal: 1.58 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -427.261536 | ostacoli: -28.672322 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.209482
+
+Step: 579 | Rwd: -34.11 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -345.417919 | ostacoli: -26.748915 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.057322
+
+Step: 63 | Rwd: -340.46 | Distanza goal: 804.93 | Motivo: Deviazione eccessiva
+azioni: -42.495462 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.031518
+
+Step: 477 | Rwd: -22.71 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -328.619190 | ostacoli: -27.643716 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.550589
+
+Step: 491 | Rwd: -5.78 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -339.403987 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.622011
+
+Step: 492 | Rwd: -9.16 | Distanza goal: 0.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -339.635858 | ostacoli: -4.559225 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.039913
+
+Step: 513 | Rwd: -173.01 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -350.502846 | ostacoli: -158.411030 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.900466
+
+Step: 533 | Rwd: -25.87 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -364.377235 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.509922
+
+Step: 593 | Rwd: -170.82 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -402.657531 | ostacoli: -110.767002 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.605245
+
+Step: 520 | Rwd: 96.03 | Distanza goal: 1.19 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.064162 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.094211
+
+Step: 475 | Rwd: 79.02 | Distanza goal: 1.33 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -223.484593 | ostacoli: -31.034263 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.541293
+
+Step: 605 | Rwd: -582.90 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -281.920812 | ostacoli: -638.767135 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.786248
+
+Step: 554 | Rwd: -60.30 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -255.920418 | ostacoli: -143.999374 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.620057
+
+Step: 626 | Rwd: 43.47 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -292.928608 | ostacoli: -7.818658 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.221622
+
+Step: 694 | Rwd: -32.80 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -327.274644 | ostacoli: -54.774881 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.247352
+
+Step: 685 | Rwd: 17.70 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -324.999114 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.700584
+
+Step: 753 | Rwd: 6.73 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -347.446327 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 54.173585
+
+Step: 460 | Rwd: 117.73 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -216.311236 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.043151
+
+Step: 468 | Rwd: 150.78 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -182.104332 | ostacoli: -2.212733 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.099531
+
+Step: 501 | Rwd: 143.13 | Distanza goal: 1.69 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -194.117574 | ostacoli: -0.147419 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.393374
+
+Step: 479 | Rwd: 143.32 | Distanza goal: 1.59 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -191.360622 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.678584
+
+Step: 562 | Rwd: 121.28 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -218.331279 | ostacoli: -1.186769 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.793556
+
+Step: 563 | Rwd: 110.39 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -225.041267 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.427597
+
+Step: 581 | Rwd: 121.41 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -218.271872 | ostacoli: -0.732391 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.416149
+
+Step: 741 | Rwd: 49.55 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -284.631964 | ostacoli: -8.781345 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.965055
+
+Step: 477 | Rwd: 157.39 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -177.229787 | ostacoli: -0.000258 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.622762
+
+Step: 580 | Rwd: 117.30 | Distanza goal: 1.39 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -226.000473 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.301778
+
+Step: 555 | Rwd: -518.59 | Distanza goal: 55.77 | Motivo: Collisione ostacolo
+azioni: -218.604921 | ostacoli: -36.037904 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.053425
+
+Step: 509 | Rwd: 139.98 | Distanza goal: 0.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -195.190422 | ostacoli: -2.506215 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.679070
+
+Step: 606 | Rwd: 101.99 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -228.375565 | ostacoli: -13.770311 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.138561
+
+Step: 659 | Rwd: -590.98 | Distanza goal: 70.72 | Motivo: Collisione ostacolo
+azioni: -261.192624 | ostacoli: -66.929777 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.143997
+
+Step: 714 | Rwd: 53.89 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -281.755427 | ostacoli: -7.315399 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.959306
+
+Step: 828 | Rwd: -571.04 | Distanza goal: 100.44 | Motivo: Deviazione eccessiva
+azioni: -317.303321 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.266998
+
+Step: 552 | Rwd: 126.33 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -210.736021 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.062273
+
+Step: 463 | Rwd: -682.33 | Distanza goal: 315.10 | Motivo: Collisione ostacolo
+azioni: -246.626207 | ostacoli: -168.544502 | posizione: 0.000000 | velocita: 0.000000 | progresso: 32.838145
+
+Step: 461 | Rwd: 91.73 | Distanza goal: 1.33 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.918858 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.653629
+
+Step: 481 | Rwd: -57.29 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -262.534759 | ostacoli: -128.980730 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.227687
+
+Step: 524 | Rwd: 48.73 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -285.889132 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.619131
+
+Step: 614 | Rwd: 15.24 | Distanza goal: 1.43 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -328.106600 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.347913
+
+Step: 579 | Rwd: 25.16 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -307.109997 | ostacoli: -10.968246 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.236715
+
+Step: 594 | Rwd: 9.48 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -321.952097 | ostacoli: -10.185202 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.618208
+
+Step: 590 | Rwd: 98.58 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -239.890556 | ostacoli: -3.060710 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.528575
+
+Step: 579 | Rwd: 100.19 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -235.497950 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.689297
+
+Step: 633 | Rwd: 86.57 | Distanza goal: 1.35 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -257.599768 | ostacoli: -0.457654 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.627787
+
+Step: 460 | Rwd: -102.18 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -436.301159 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.121990
+
+Step: 457 | Rwd: -96.89 | Distanza goal: 1.19 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -430.950569 | ostacoli: -0.008814 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.067876
+
+Step: 528 | Rwd: -159.91 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -494.932017 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.021049
+
+Step: 607 | Rwd: -228.23 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -569.590225 | ostacoli: -1.170728 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.535005
+
+Step: 557 | Rwd: -233.14 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -520.798706 | ostacoli: -49.368964 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.025075
+
+Step: 657 | Rwd: -274.96 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -619.566175 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.607475
+
+Step: 588 | Rwd: -221.38 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -551.774761 | ostacoli: -7.692897 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.086668
+
+Step: 809 | Rwd: -406.75 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -760.792459 | ostacoli: -0.005253 | posizione: 0.000000 | velocita: 0.000000 | progresso: 54.043996
+
+Step: 703 | Rwd: -525.87 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -661.205857 | ostacoli: -214.320293 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.660063
+
+Step: 502 | Rwd: 117.43 | Distanza goal: 1.45 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -219.962895 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.393810
+
+Step: 520 | Rwd: 112.47 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -225.369892 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.841206
+
+Step: 594 | Rwd: -11.20 | Distanza goal: 1.48 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -253.240963 | ostacoli: -100.552496 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.596027
+
+Step: 567 | Rwd: 92.92 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.087216 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.008481
+
+Step: 581 | Rwd: 46.70 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -247.948397 | ostacoli: -43.542400 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.187425
+
+Step: 680 | Rwd: 49.81 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -295.555255 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.361045
+
+Step: 786 | Rwd: -646.78 | Distanza goal: 34.32 | Motivo: Collisione ostacolo
+azioni: -342.757911 | ostacoli: -53.355719 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.332549
+
+Step: 502 | Rwd: 156.88 | Distanza goal: 1.18 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -166.868930 | ostacoli: -10.589227 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.342693
+
+Step: 499 | Rwd: -722.59 | Distanza goal: 335.46 | Motivo: Deviazione eccessiva
+azioni: -164.226625 | ostacoli: -292.522355 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.160847
+
+Step: 459 | Rwd: 184.49 | Distanza goal: 1.63 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -149.451450 | ostacoli: -0.027278 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.973715
+
+Step: 538 | Rwd: 169.52 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -168.604894 | ostacoli: -0.849656 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.972259
+
+Step: 508 | Rwd: 161.94 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -160.071295 | ostacoli: -14.624120 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.639886
+
+Step: 559 | Rwd: 155.85 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -185.635851 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.485966
+
+Step: 580 | Rwd: 148.69 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -184.541059 | ostacoli: -10.168427 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.403075
+
+Step: 606 | Rwd: 96.32 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -196.684090 | ostacoli: -42.504553 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.506638
+
+Step: 517 | Rwd: 32.82 | Distanza goal: 1.46 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -166.930537 | ostacoli: -135.066410 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.815680
+
+Step: 465 | Rwd: 157.69 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -176.889982 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.579273
+
+Step: 482 | Rwd: 151.88 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -177.415640 | ostacoli: -4.949233 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.247662
+
+Step: 494 | Rwd: 155.25 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -181.511124 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.764130
+
+Step: 498 | Rwd: 146.17 | Distanza goal: 1.53 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -190.461569 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.630229
+
+Step: 536 | Rwd: 138.15 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -200.667861 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.813733
+
+Step: 622 | Rwd: 113.05 | Distanza goal: 1.37 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -228.859978 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.907181
+
+Step: 578 | Rwd: 104.91 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -211.478970 | ostacoli: -26.349188 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.739988
+
+Step: 119 | Rwd: -367.17 | Distanza goal: 635.22 | Motivo: Collisione ostacolo
+azioni: -53.320113 | ostacoli: -22.964264 | posizione: 0.000000 | velocita: 0.000000 | progresso: 9.118894
+
+Step: 527 | Rwd: 79.01 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -253.162460 | ostacoli: -5.549635 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.726447
+
+Step: 526 | Rwd: 80.34 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -250.508249 | ostacoli: -6.996932 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.847429
+
+Step: 524 | Rwd: 93.44 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -245.099568 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.539770
+
+Step: 523 | Rwd: 77.94 | Distanza goal: 1.24 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -248.421820 | ostacoli: -12.728502 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.086891
+
+Step: 563 | Rwd: 67.91 | Distanza goal: 1.31 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -270.191354 | ostacoli: -2.110385 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.208136
+
+Step: 594 | Rwd: 53.81 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -284.532694 | ostacoli: -3.321958 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.668832
+
+Step: 617 | Rwd: 44.77 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -296.212671 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.984972
+
+Step: 469 | Rwd: 114.76 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -219.219866 | ostacoli: -1.026890 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.003908
+
+Step: 474 | Rwd: 185.48 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -149.194490 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.672400
+
+Step: 528 | Rwd: 164.53 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -173.848384 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.378377
+
+Step: 507 | Rwd: 168.45 | Distanza goal: 1.05 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -157.363485 | ostacoli: -10.714806 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.524650
+
+Step: 544 | Rwd: 83.47 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -166.069103 | ostacoli: -89.890615 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.424891
+
+Step: 574 | Rwd: 153.30 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -182.627458 | ostacoli: -0.043826 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.966987
+
+Step: 652 | Rwd: 138.13 | Distanza goal: 1.63 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -209.433435 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.567620
+
+Step: 606 | Rwd: 139.08 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -199.070162 | ostacoli: -3.568112 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.717929
+
+Step: 302 | Rwd: -398.61 | Distanza goal: 323.44 | Motivo: Deviazione eccessiva
+azioni: -119.352987 | ostacoli: -0.545741 | posizione: 0.000000 | velocita: 0.000000 | progresso: 21.287312
+
+Step: 524 | Rwd: 7.74 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -210.197074 | ostacoli: -115.840170 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.772631
+
+Step: 514 | Rwd: 132.34 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -198.969280 | ostacoli: -5.101490 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.406317
+
+Step: 565 | Rwd: 111.74 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -225.427893 | ostacoli: -4.511288 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.681502
+
+Step: 539 | Rwd: 130.85 | Distanza goal: 1.34 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -209.418247 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.269178
+
+Step: 526 | Rwd: 96.00 | Distanza goal: 1.59 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -208.666209 | ostacoli: -31.337896 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.005494
+
+Step: 671 | Rwd: 88.21 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -258.473020 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.685041
+
+Step: 703 | Rwd: 68.63 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -275.900906 | ostacoli: -4.551140 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.079693
+
+Step: 524 | Rwd: 127.02 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -207.611436 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.629000
+
+Step: 402 | Rwd: -373.73 | Distanza goal: 210.63 | Motivo: Deviazione eccessiva
+azioni: -100.742107 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 27.013593
+
+Step: 465 | Rwd: -543.04 | Distanza goal: 316.33 | Motivo: Collisione ostacolo
+azioni: -118.514261 | ostacoli: -157.283026 | posizione: 0.000000 | velocita: 0.000000 | progresso: 32.758639
+
+Step: 478 | Rwd: 209.68 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -122.060054 | ostacoli: -3.861977 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.605311
+
+Step: 525 | Rwd: 206.33 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -132.554731 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.885060
+
+Step: 554 | Rwd: -434.35 | Distanza goal: 58.79 | Motivo: Collisione ostacolo
+azioni: -139.108585 | ostacoli: -31.117464 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.877269
+
+Step: 605 | Rwd: 185.43 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -151.907833 | ostacoli: -6.647523 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.984934
+
+Step: 624 | Rwd: 182.20 | Distanza goal: 1.32 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -157.487573 | ostacoli: -6.463779 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.147070
+
+Step: 121 | Rwd: -373.02 | Distanza goal: 636.09 | Motivo: Collisione ostacolo
+azioni: -52.066341 | ostacoli: -30.223465 | posizione: 0.000000 | velocita: 0.000000 | progresso: 9.273901
+
+Step: 489 | Rwd: 121.68 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -214.773960 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.454408
+
+Step: 468 | Rwd: 119.11 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -215.471735 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.585534
+
+Step: 460 | Rwd: 122.29 | Distanza goal: 1.69 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -211.874548 | ostacoli: -0.000063 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.163893
+
+Step: 522 | Rwd: 101.92 | Distanza goal: 1.15 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -233.036552 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.958578
+
+Step: 530 | Rwd: 91.04 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -237.274623 | ostacoli: -8.559549 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.869943
+
+Step: 499 | Rwd: 108.78 | Distanza goal: 1.49 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -227.458165 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.233284
+
+Step: 508 | Rwd: 105.50 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -224.676334 | ostacoli: -7.933297 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.109602
+
+Step: 479 | Rwd: 114.64 | Distanza goal: 1.01 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -216.718265 | ostacoli: -4.271373 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.631924
+
+Step: 204 | Rwd: -376.49 | Distanza goal: 448.19 | Motivo: Deviazione eccessiva
+azioni: -92.029729 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 15.538979
+
+Step: 464 | Rwd: 132.20 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -201.838894 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.043730
+
+Step: 541 | Rwd: 92.14 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -244.596157 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.732689
+
+Step: 536 | Rwd: 95.58 | Distanza goal: 1.31 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -243.228574 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.807270
+
+Step: 563 | Rwd: 84.89 | Distanza goal: 1.59 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -253.062678 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.949528
+
+Step: 642 | Rwd: 52.18 | Distanza goal: 1.31 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -291.246375 | ostacoli: -2.851486 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.277729
+
+Step: 847 | Rwd: -640.15 | Distanza goal: 154.55 | Motivo: Schianto a terra
+azioni: -387.397432 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.246530
+
+Step: 319 | Rwd: -416.52 | Distanza goal: 378.75 | Motivo: Deviazione eccessiva
+azioni: -135.844066 | ostacoli: -2.043056 | posizione: 0.000000 | velocita: 0.000000 | progresso: 21.364373
+
+Step: 486 | Rwd: 123.86 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -209.784227 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.646991
+
+Step: 567 | Rwd: 99.05 | Distanza goal: 1.34 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -237.153982 | ostacoli: -4.022391 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.226009
+
+Step: 558 | Rwd: 92.97 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -241.269676 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.238011
+
+Step: 587 | Rwd: 87.41 | Distanza goal: 1.64 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -256.447953 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.860538
+
+Step: 619 | Rwd: 68.05 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -267.770460 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.822019
+
+Step: 704 | Rwd: -5.53 | Distanza goal: 1.17 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -301.586219 | ostacoli: -50.721581 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.775938
+
+Step: 746 | Rwd: 19.31 | Distanza goal: 1.45 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -319.573564 | ostacoli: -11.658244 | posizione: 0.000000 | velocita: 0.000000 | progresso: 50.545633
+
+Step: 483 | Rwd: 126.69 | Distanza goal: 1.23 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -200.362083 | ostacoli: -7.258700 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.306000
+
+Step: 412 | Rwd: -474.36 | Distanza goal: 268.86 | Motivo: Deviazione eccessiva
+azioni: -188.545141 | ostacoli: -12.475155 | posizione: 0.000000 | velocita: 0.000000 | progresso: 26.661053
+
+Step: 485 | Rwd: 116.38 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -217.298664 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.680095
+
+Step: 522 | Rwd: 100.22 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -237.666146 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.888676
+
+Step: 548 | Rwd: 89.79 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -250.950120 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.735616
+
+Step: 575 | Rwd: 55.97 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -270.092833 | ostacoli: -16.520772 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.582602
+
+Step: 589 | Rwd: 66.32 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -268.956723 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.277601
+
+Step: 602 | Rwd: -587.17 | Distanza goal: 29.52 | Motivo: Collisione ostacolo
+azioni: -281.070482 | ostacoli: -42.605239 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.506192
+
+Step: 555 | Rwd: 124.36 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -199.273049 | ostacoli: -12.330309 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.966688
+
+Step: 563 | Rwd: 131.76 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -202.126503 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.888395
+
+Step: 477 | Rwd: 156.00 | Distanza goal: 1.53 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -171.243332 | ostacoli: -7.742847 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.983116
+
+Step: 541 | Rwd: 24.30 | Distanza goal: 1.17 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -315.974052 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.275183
+
+Step: 549 | Rwd: 17.85 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -322.835850 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.689446
+
+Step: 554 | Rwd: 5.08 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -332.039772 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.115627
+
+Step: 616 | Rwd: -20.43 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -363.229274 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.795435
+
+Step: 547 | Rwd: 7.61 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -322.960622 | ostacoli: -6.402796 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.969243
+
+Step: 650 | Rwd: -67.25 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -381.853693 | ostacoli: -29.265604 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.867330
+
+Step: 672 | Rwd: -51.89 | Distanza goal: 1.34 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -398.616288 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.727090
+
+Step: 672 | Rwd: -53.22 | Distanza goal: 1.38 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -399.968246 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.743711
+
+Step: 503 | Rwd: 19.38 | Distanza goal: 1.09 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -298.123434 | ostacoli: -19.009213 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.516432
+
+Step: 315 | Rwd: -503.82 | Distanza goal: 403.54 | Motivo: Deviazione eccessiva
+azioni: -185.829367 | ostacoli: -39.716700 | posizione: 0.000000 | velocita: 0.000000 | progresso: 21.721778
+
+Step: 517 | Rwd: -66.92 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -298.891378 | ostacoli: -102.876788 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.844086
+
+Step: 509 | Rwd: 32.66 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -300.547160 | ostacoli: -1.707881 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.912443
+
+Step: 553 | Rwd: -39.38 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -319.715498 | ostacoli: -56.672729 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.005837
+
+Step: 549 | Rwd: 23.31 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -317.748613 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.062825
+
+Step: 603 | Rwd: -70.90 | Distanza goal: 1.25 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -358.086044 | ostacoli: -54.910546 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.092969
+
+Step: 629 | Rwd: -121.56 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -371.738243 | ostacoli: -87.069387 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.250310
+
+Step: 196 | Rwd: -352.02 | Distanza goal: 441.48 | Motivo: Deviazione eccessiva
+azioni: -65.601318 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 13.583197
+
+Step: 462 | Rwd: 182.23 | Distanza goal: 1.44 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -151.798215 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.032471
+
+Step: 528 | Rwd: 162.76 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -172.193809 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.954172
+
+Step: 520 | Rwd: 150.59 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -171.023636 | ostacoli: -12.775672 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.394185
+
+Step: 594 | Rwd: 70.18 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -194.722595 | ostacoli: -70.699832 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.599706
+
+Step: 571 | Rwd: 144.83 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -188.510113 | ostacoli: -2.345754 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.688032
+
+Step: 528 | Rwd: 164.37 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -174.448898 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.817716
+
+Step: 637 | Rwd: 133.14 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -212.028183 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.167060
+
+Step: 626 | Rwd: 137.19 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -209.659556 | ostacoli: -0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.854399
+
+Step: 490 | Rwd: 116.12 | Distanza goal: 1.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -219.634473 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.757847
+
+Step: 511 | Rwd: 100.71 | Distanza goal: 1.38 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -230.205926 | ostacoli: -3.991436 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.911127
+
+Step: 522 | Rwd: 103.52 | Distanza goal: 1.50 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -235.111188 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.628697
+
+Step: 696 | Rwd: 27.48 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -315.373126 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.854566
+
+Step: 686 | Rwd: 34.60 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -308.068349 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.663517
+
+Step: 743 | Rwd: 3.16 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -342.562833 | ostacoli: -2.217054 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.936845
+
+Step: 741 | Rwd: -599.97 | Distanza goal: 157.31 | Motivo: Deviazione eccessiva
+azioni: -338.196524 | ostacoli: -4.481078 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.705338
+
+Step: 61 | Rwd: -354.20 | Distanza goal: 698.40 | Motivo: Collisione ostacolo
+azioni: -24.366380 | ostacoli: -32.205035 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.369881
+
+Step: 484 | Rwd: 134.15 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -199.378295 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.527631
+
+Step: 489 | Rwd: 136.32 | Distanza goal: 1.60 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -199.438782 | ostacoli: -0.863415 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.617235
+
+Step: 482 | Rwd: 127.77 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -195.694111 | ostacoli: -11.571545 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.038583
+
+Step: 503 | Rwd: 94.79 | Distanza goal: 1.01 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -209.367560 | ostacoli: -30.204429 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.363051
+
+Step: 558 | Rwd: 111.55 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -225.070261 | ostacoli: -3.653901 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.276906
+
+Step: 654 | Rwd: 78.95 | Distanza goal: 1.60 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -268.279060 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.231025
+
+Step: 481 | Rwd: 141.03 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -193.935337 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.970271
+
+Step: 751 | Rwd: 48.57 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -305.513944 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 54.079692
+
+Step: 478 | Rwd: 147.23 | Distanza goal: 1.63 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -187.495086 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.727062
+
+Step: 457 | Rwd: 157.02 | Distanza goal: 1.13 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -176.925701 | ostacoli: -0.072770 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.017601
+
+Step: 470 | Rwd: 149.53 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -183.374926 | ostacoli: -1.771756 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.674216
+
+Step: 536 | Rwd: 125.36 | Distanza goal: 1.37 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -214.271101 | ostacoli: -0.189466 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.819548
+
+Step: 523 | Rwd: 114.82 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -198.341718 | ostacoli: -22.808706 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.968136
+
+Step: 529 | Rwd: 127.54 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -203.491348 | ostacoli: -6.008367 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.042480
+
+Step: 561 | Rwd: 121.11 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -216.082486 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.194010
+
+Step: 521 | Rwd: 77.63 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -242.411622 | ostacoli: -13.989670 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.032285
+
+Step: 486 | Rwd: 106.22 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -228.331934 | ostacoli: -0.329310 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.886206
+
+Step: 486 | Rwd: 106.32 | Distanza goal: 1.56 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -229.380968 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.698096
+
+Step: 536 | Rwd: 85.97 | Distanza goal: 1.01 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -253.807287 | ostacoli: -0.015001 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.796975
+
+Step: 573 | Rwd: -26.69 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -270.251614 | ostacoli: -95.913781 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.480108
+
+Step: 627 | Rwd: 44.56 | Distanza goal: 1.71 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -291.351605 | ostacoli: -8.385692 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.295776
+
+Step: 606 | Rwd: 49.81 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -283.223294 | ostacoli: -0.495320 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.531692
+
+Step: 590 | Rwd: 8.47 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -274.542675 | ostacoli: -59.131704 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.144660
+
+Step: 566 | Rwd: 70.43 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -263.392532 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.826947
+
+Step: 474 | Rwd: 99.64 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -234.054950 | ostacoli: -1.340877 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.035733
+
+Step: 476 | Rwd: 89.07 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -237.150083 | ostacoli: -8.689790 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.911576
+
+Step: 514 | Rwd: 79.61 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -252.524179 | ostacoli: -5.885614 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.021260
+
+Step: 531 | Rwd: 76.77 | Distanza goal: 1.45 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -261.040757 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.814496
+
+Step: 521 | Rwd: 75.48 | Distanza goal: 1.18 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -260.405998 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.885721
+
+Step: 622 | Rwd: -691.97 | Distanza goal: 24.52 | Motivo: Collisione ostacolo
+azioni: -308.012349 | ostacoli: -126.056231 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.094601
+
+Step: 661 | Rwd: -593.91 | Distanza goal: 82.50 | Motivo: Schianto a terra
+azioni: -324.645751 | ostacoli: -7.730562 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.470410
+
+Step: 123 | Rwd: -382.17 | Distanza goal: 636.44 | Motivo: Collisione ostacolo
+azioni: -64.414483 | ostacoli: -27.159034 | posizione: 0.000000 | velocita: 0.000000 | progresso: 9.404412
+
+Step: 481 | Rwd: 84.05 | Distanza goal: 1.81 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -251.293695 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.339834
+
+Step: 455 | Rwd: 96.59 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -237.246962 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.840194
+
+Step: 523 | Rwd: 65.89 | Distanza goal: 1.38 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -269.058868 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.951316
+
+Step: 516 | Rwd: 62.40 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -272.879495 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.276731
+
+Step: 564 | Rwd: 44.39 | Distanza goal: 1.48 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -292.533626 | ostacoli: -3.307314 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.226642
+
+Step: 545 | Rwd: 47.04 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -285.436506 | ostacoli: -8.383127 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.854796
+
+Step: 606 | Rwd: 25.21 | Distanza goal: 1.53 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -314.115363 | ostacoli: -3.219415 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.546768
+
+Step: 540 | Rwd: 61.83 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -276.794500 | ostacoli: -0.410609 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.030804
+
+Step: 486 | Rwd: 151.71 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -184.418650 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.127985
+
+Step: 494 | Rwd: 154.36 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -182.519926 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.883112
+
+Step: 509 | Rwd: 149.88 | Distanza goal: 1.32 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -186.774165 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.658379
+
+Step: 559 | Rwd: 131.51 | Distanza goal: 1.64 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -209.996723 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.505453
+
+Step: 528 | Rwd: 132.41 | Distanza goal: 1.67 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -195.380221 | ostacoli: -9.968788 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.755131
+
+Step: 605 | Rwd: 114.55 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -223.957551 | ostacoli: -5.632224 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.141449
+
+Step: 570 | Rwd: 8.90 | Distanza goal: 1.21 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -215.972622 | ostacoli: -114.794736 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.671671
+
+Step: 407 | Rwd: -518.74 | Distanza goal: 261.93 | Motivo: Deviazione eccessiva
+azioni: -236.969363 | ostacoli: -9.002636 | posizione: 0.000000 | velocita: 0.000000 | progresso: 27.233717
+
+Step: 457 | Rwd: 58.21 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -264.201974 | ostacoli: -11.324306 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.733351
+
+Step: 509 | Rwd: 23.45 | Distanza goal: 1.55 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -297.458027 | ostacoli: -15.714182 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.625917
+
+Step: 566 | Rwd: -0.67 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -335.813323 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.143803
+
+Step: 587 | Rwd: -3.73 | Distanza goal: 1.59 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -347.428905 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.698261
+
+Step: 618 | Rwd: -17.48 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -360.923596 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.445254
+
+Step: 664 | Rwd: -967.80 | Distanza goal: 132.47 | Motivo: Deviazione eccessiva
+azioni: -391.164838 | ostacoli: -315.089738 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.457301
+
+Step: 827 | Rwd: -741.09 | Distanza goal: 124.85 | Motivo: Deviazione eccessiva
+azioni: -487.410870 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.323305
+
+Step: 595 | Rwd: -5.42 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -349.041065 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.621402
+
+Step: 479 | Rwd: 132.38 | Distanza goal: 1.13 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -198.484718 | ostacoli: -4.765734 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.630892
+
+Step: 455 | Rwd: 133.99 | Distanza goal: 0.84 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -190.300874 | ostacoli: -9.423945 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.718379
+
+Step: 461 | Rwd: 143.45 | Distanza goal: 1.33 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -190.598787 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.049824
+
+Step: 491 | Rwd: 131.87 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -203.331230 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.205745
+
+Step: 603 | Rwd: 37.81 | Distanza goal: 1.05 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -251.905460 | ostacoli: -52.389561 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.107602
+
+Step: 690 | Rwd: 49.43 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -288.429790 | ostacoli: -7.114779 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.971622
+
+Step: 788 | Rwd: -622.90 | Distanza goal: 33.53 | Motivo: Collisione ostacolo
+azioni: -333.332665 | ostacoli: -39.359996 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.796526
+
+Step: 61 | Rwd: -361.16 | Distanza goal: 693.58 | Motivo: Collisione ostacolo
+azioni: -22.310882 | ostacoli: -41.412016 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.560799
+
+Step: 480 | Rwd: 155.34 | Distanza goal: 1.41 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -178.380150 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.719771
+
+Step: 478 | Rwd: 151.83 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -178.608536 | ostacoli: -5.127927 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.563243
+
+Step: 458 | Rwd: 161.00 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -173.040954 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.045604
+
+Step: 511 | Rwd: 142.94 | Distanza goal: 1.15 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -188.665372 | ostacoli: -6.068001 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.673593
+
+Step: 526 | Rwd: 131.88 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -197.522795 | ostacoli: -7.505072 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.905167
+
+Step: 597 | Rwd: 125.65 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -218.651115 | ostacoli: -0.005204 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.308682
+
+Step: 492 | Rwd: 146.28 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -185.606431 | ostacoli: -3.087486 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.970772
+
+Step: 632 | Rwd: 94.58 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -235.039673 | ostacoli: -8.237968 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.853333
+
+Step: 482 | Rwd: 188.19 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -145.415454 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.609965
+
+Step: 499 | Rwd: 185.63 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -150.553747 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.188091
+
+Step: 588 | Rwd: 153.31 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -177.468000 | ostacoli: -6.671561 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.451465
+
+Step: 488 | Rwd: -735.03 | Distanza goal: 143.99 | Motivo: Deviazione eccessiva
+azioni: -232.270146 | ostacoli: -234.919555 | posizione: 0.000000 | velocita: 0.000000 | progresso: 32.164522
+
+Step: 521 | Rwd: 81.65 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -248.116917 | ostacoli: -6.892591 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.656953
+
+Step: 564 | Rwd: 57.69 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -269.429350 | ostacoli: -8.988143 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.108505
+
+Step: 577 | Rwd: 50.97 | Distanza goal: 1.65 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -265.255761 | ostacoli: -21.810861 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.039149
+
+Step: 621 | Rwd: 49.73 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -292.128833 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.859036
+
+Step: 630 | Rwd: 43.37 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -299.264825 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.638627
+
+Step: 700 | Rwd: 5.51 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -333.026680 | ostacoli: -6.438776 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.980114
+
+Step: 465 | Rwd: 24.66 | Distanza goal: 1.64 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -309.964964 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.619994
+
+Step: 477 | Rwd: -10.87 | Distanza goal: 1.31 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -315.037851 | ostacoli: -29.401473 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.566905
+
+Step: 510 | Rwd: -10.92 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -343.696980 | ostacoli: -5.113199 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.887591
+
+Step: 479 | Rwd: 11.57 | Distanza goal: 1.51 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -323.872149 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.438311
+
+Step: 457 | Rwd: 23.88 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -310.147555 | ostacoli: -0.088862 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.119383
+
+Step: 625 | Rwd: -93.18 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -425.450942 | ostacoli: -13.805376 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.079539
+
+Step: 661 | Rwd: -770.20 | Distanza goal: 74.69 | Motivo: Collisione ostacolo
+azioni: -443.579239 | ostacoli: -63.919973 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.296777
+
+Step: 865 | Rwd: -246.74 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -587.256376 | ostacoli: -2.867363 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.380529
+
+Step: 490 | Rwd: 9.37 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -326.250619 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.616491
+
+Step: 190 | Rwd: -408.59 | Distanza goal: 434.42 | Motivo: Deviazione eccessiva
+azioni: -121.834701 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 13.240317
+
+Step: 469 | Rwd: 25.46 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -308.263965 | ostacoli: -1.133866 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.855737
+
+Step: 522 | Rwd: 4.59 | Distanza goal: 1.76 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -333.442425 | ostacoli: -0.168801 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.196510
+
+Step: 521 | Rwd: -3.96 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -339.809270 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.850759
+
+Step: 593 | Rwd: -51.29 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -387.197126 | ostacoli: -0.032107 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.936061
+
+Step: 611 | Rwd: -49.77 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -394.424251 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.655665
+
+Step: 706 | Rwd: -713.73 | Distanza goal: 156.39 | Motivo: Schianto a terra
+azioni: -453.869330 | ostacoli: -2.424422 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.559893
+
+Step: 491 | Rwd: -562.84 | Distanza goal: 41.76 | Motivo: Collisione ostacolo
+azioni: -233.760980 | ostacoli: -63.926591 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.850525
+
+Step: 552 | Rwd: 63.98 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -261.868362 | ostacoli: -13.383491 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.227989
+
+Step: 599 | Rwd: 59.82 | Distanza goal: 1.49 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -284.520145 | ostacoli: -0.018260 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.362230
+
+Step: 592 | Rwd: 53.97 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -283.086701 | ostacoli: -4.686149 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.741874
+
+Step: 576 | Rwd: 62.91 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -274.086919 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.000280
+
+Step: 578 | Rwd: 56.25 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -277.304249 | ostacoli: -9.594271 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.147959
+
+Step: 654 | Rwd: -3.07 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -315.103928 | ostacoli: -31.802794 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.835094
+
+Step: 793 | Rwd: -28.01 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -380.106554 | ostacoli: -1.883169 | posizione: 0.000000 | velocita: 0.000000 | progresso: 53.983172
+
+Step: 546 | Rwd: 70.89 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -264.109125 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.994422
+
+Step: 496 | Rwd: 65.29 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -269.686411 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.980438
+
+Step: 502 | Rwd: 67.14 | Distanza goal: 1.14 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -269.020324 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.155589
+
+Step: 572 | Rwd: -97.09 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -317.182051 | ostacoli: -119.581812 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.675168
+
+Step: 592 | Rwd: 23.88 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -314.784003 | ostacoli: -0.629982 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.293795
+
+Step: 628 | Rwd: -2.55 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -337.599327 | ostacoli: -9.312333 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.361712
+
+Step: 653 | Rwd: -44.62 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -356.673531 | ostacoli: -31.764961 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.817800
+
+Step: 652 | Rwd: -7.24 | Distanza goal: 1.38 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -354.785588 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.548747
+
+Step: 454 | Rwd: 42.94 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -290.952844 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.889397
+
+Step: 495 | Rwd: 23.79 | Distanza goal: 0.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -313.049596 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.836749
+
+Step: 519 | Rwd: -8.08 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -333.030858 | ostacoli: -9.073095 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.027885
+
+Step: 526 | Rwd: 1.94 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -336.629679 | ostacoli: -0.019842 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.594289
+
+Step: 550 | Rwd: -21.44 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -349.635180 | ostacoli: -6.582732 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.775990
+
+Step: 560 | Rwd: -15.37 | Distanza goal: 1.19 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -354.686312 | ostacoli: -1.432906 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.747375
+
+Step: 653 | Rwd: -71.62 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -418.841210 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.221961
+
+Step: 706 | Rwd: -104.31 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -449.637892 | ostacoli: -3.820057 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.149296
+
+Step: 473 | Rwd: 31.29 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -303.578817 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.867047
+
+Step: 483 | Rwd: -85.35 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -411.878311 | ostacoli: -7.760854 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.287835
+
+Step: 552 | Rwd: -148.65 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -465.233812 | ostacoli: -17.854251 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.437398
+
+Step: 565 | Rwd: -135.74 | Distanza goal: 1.86 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -473.270265 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.528948
+
+Step: 623 | Rwd: -275.38 | Distanza goal: 1.91 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -526.076203 | ostacoli: -86.525461 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.225617
+
+Step: 628 | Rwd: -187.90 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -531.391668 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.496124
+
+Step: 652 | Rwd: -229.33 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -542.482973 | ostacoli: -30.688453 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.836604
+
+Step: 736 | Rwd: -301.64 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -618.087958 | ostacoli: -32.757702 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.209620
+
+Step: 475 | Rwd: -117.23 | Distanza goal: 1.66 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -451.975604 | ostacoli: -0.008161 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.753555
+
+Step: 512 | Rwd: -145.57 | Distanza goal: 1.72 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -482.592070 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.019515
+
+Step: 508 | Rwd: -143.65 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -480.251921 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.597688
+
+Step: 518 | Rwd: -165.30 | Distanza goal: 1.75 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -490.473599 | ostacoli: -10.800992 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.976901
+
+Step: 528 | Rwd: -164.34 | Distanza goal: 1.85 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -502.672820 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.337787
+
+Step: 604 | Rwd: -292.21 | Distanza goal: 1.62 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -579.629925 | ostacoli: -54.690518 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.106696
+
+Step: 604 | Rwd: -253.64 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -574.865493 | ostacoli: -13.390810 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.612671
+
+Step: 689 | Rwd: -305.34 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -647.938866 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.601173
+
+Step: 594 | Rwd: -328.87 | Distanza goal: 1.50 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -563.779600 | ostacoli: -107.694948 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.605843
+
+Step: 473 | Rwd: -0.32 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -301.713578 | ostacoli: -34.131789 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.523679
+
+Step: 490 | Rwd: 16.84 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -316.778432 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.620022
+
+Step: 521 | Rwd: -1.75 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -332.081118 | ostacoli: -8.681480 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.008869
+
+Step: 559 | Rwd: -17.01 | Distanza goal: 1.57 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -358.428836 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.422720
+
+Step: 526 | Rwd: -286.62 | Distanza goal: 1.24 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -337.157937 | ostacoli: -284.986200 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.528913
+
+Step: 568 | Rwd: -108.60 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -366.310893 | ostacoli: -82.151452 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.863613
+
+Step: 638 | Rwd: -67.36 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -406.764701 | ostacoli: -4.472880 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.875472
+
+Step: 508 | Rwd: -2.61 | Distanza goal: 1.64 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -332.964317 | ostacoli: -7.444204 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.799816
+
+Step: 521 | Rwd: -9.58 | Distanza goal: 1.14 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -337.508436 | ostacoli: -8.781031 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.708763
+
+Step: 509 | Rwd: 3.95 | Distanza goal: 1.53 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -332.709842 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.662668
+
+Step: 524 | Rwd: -6.00 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -340.334534 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.330779
+
+Step: 556 | Rwd: -104.55 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -360.043452 | ostacoli: -84.346331 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.839645
+
+Step: 538 | Rwd: -10.48 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -350.218064 | ostacoli: -0.033072 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.775141
+
+Step: 618 | Rwd: -74.14 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -407.342397 | ostacoli: -0.334551 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.538346
+
+Step: 653 | Rwd: -82.78 | Distanza goal: 1.77 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -430.327931 | ostacoli: -0.022214 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.566002
+
+Step: 578 | Rwd: -54.57 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -375.726911 | ostacoli: -16.885204 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.038241
+
+Step: 472 | Rwd: -135.03 | Distanza goal: 1.44 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -461.041889 | ostacoli: -7.865578 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.878658
+
+Step: 547 | Rwd: -205.95 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -531.098501 | ostacoli: -10.817418 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.967434
+
+Step: 602 | Rwd: -244.92 | Distanza goal: 1.78 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -589.237931 | ostacoli: -0.047726 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.361132
+
+Step: 584 | Rwd: -283.25 | Distanza goal: 1.82 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -570.291393 | ostacoli: -51.133221 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.173335
+
+Step: 621 | Rwd: -262.92 | Distanza goal: 1.88 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -602.589347 | ostacoli: -4.131070 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.801382
+
+Step: 591 | Rwd: -234.02 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -577.469172 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.453093
+
+Step: 598 | Rwd: -243.61 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -587.136325 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.522478
+
+Step: 456 | Rwd: -167.04 | Distanza goal: 1.39 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -486.571863 | ostacoli: -14.196165 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.725034
+
+Step: 504 | Rwd: -208.15 | Distanza goal: 1.46 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -533.622298 | ostacoli: -11.032327 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.506255
+
+Step: 503 | Rwd: -206.33 | Distanza goal: 1.45 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -533.048812 | ostacoli: -7.629616 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.349557
+
+Step: 487 | Rwd: -179.99 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -516.262313 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.268147
+
+Step: 522 | Rwd: -215.50 | Distanza goal: 1.45 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -553.406148 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.906201
+
+Step: 631 | Rwd: -317.90 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -664.983484 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.087338
+
+Step: 604 | Rwd: -295.39 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -640.104280 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 44.715530
+
+Step: 625 | Rwd: -319.71 | Distanza goal: 1.68 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -661.563851 | ostacoli: -4.209309 | posizione: 0.000000 | velocita: 0.000000 | progresso: 46.062510
+
+Step: 590 | Rwd: -342.35 | Distanza goal: 1.80 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -626.351311 | ostacoli: -58.230422 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.229554
+
+Step: 533 | Rwd: -492.91 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -818.415699 | ostacoli: -9.937539 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.444057
+
+Step: 614 | Rwd: -602.08 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -945.987494 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.902638
+
+Step: 595 | Rwd: -581.00 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -916.267091 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.271031
+
+Step: 652 | Rwd: -1280.73 | Distanza goal: 94.60 | Motivo: Schianto a terra
+azioni: -1007.259449 | ostacoli: -11.842044 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.375358
+
+Step: 704 | Rwd: -742.86 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1085.333958 | ostacoli: -0.686970 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.164126
+
+Step: 745 | Rwd: -795.82 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1142.970002 | ostacoli: -0.042357 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.192237
+
+Step: 776 | Rwd: -851.71 | Distanza goal: 1.94 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1194.331142 | ostacoli: -6.875769 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.494117
+
+Step: 703 | Rwd: -761.23 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1073.486340 | ostacoli: -31.633012 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.893716
+
+Step: 662 | Rwd: -670.30 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1010.585506 | ostacoli: -1.520954 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.808085
+
+Step: 676 | Rwd: -689.11 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1031.960438 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 42.854086
+
+Step: 195 | Rwd: -616.21 | Distanza goal: 427.41 | Motivo: Deviazione eccessiva
+azioni: -330.446829 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 14.235352
+
+Step: 509 | Rwd: -534.59 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -871.265282 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.675436
+
+Step: 589 | Rwd: -686.76 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1009.795693 | ostacoli: -11.774789 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.814518
+
+Step: 613 | Rwd: -726.87 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1050.488288 | ostacoli: -10.517420 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.130999
+
+Step: 572 | Rwd: -641.06 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -977.523014 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.465449
+
+Step: 579 | Rwd: -705.23 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -989.716544 | ostacoli: -49.553140 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.043478
+
+Step: 679 | Rwd: -846.59 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1158.068566 | ostacoli: -24.428279 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.911207
+
+Step: 671 | Rwd: -800.09 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1141.152221 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.057403
+
+Step: 620 | Rwd: -814.15 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1058.576923 | ostacoli: -91.620328 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.050914
+
+Step: 555 | Rwd: -614.64 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -946.365655 | ostacoli: -3.472812 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.195020
+
+Step: 610 | Rwd: -697.75 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1036.160800 | ostacoli: -0.035141 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.448603
+
+Step: 556 | Rwd: -603.75 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -940.125963 | ostacoli: -0.000710 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.375193
+
+Step: 639 | Rwd: -739.74 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1079.187241 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.442695
+
+Step: 667 | Rwd: -784.08 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1127.306529 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.228409
+
+Step: 677 | Rwd: -830.31 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1155.090982 | ostacoli: -15.157423 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.937552
+
+Step: 775 | Rwd: -1000.57 | Distanza goal: 1.97 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1319.913430 | ostacoli: -27.826458 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.168635
+
+Step: 198 | Rwd: -577.77 | Distanza goal: 337.43 | Motivo: Deviazione eccessiva
+azioni: -294.862219 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 17.087815
+
+Step: 516 | Rwd: -608.10 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -772.036435 | ostacoli: -171.899978 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.832764
+
+Step: 598 | Rwd: -568.17 | Distanza goal: 1.89 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -904.720223 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.549207
+
+Step: 611 | Rwd: -576.62 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -913.771695 | ostacoli: -0.008962 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.163707
+
+Step: 653 | Rwd: -649.24 | Distanza goal: 2.00 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -990.318867 | ostacoli: -0.775665 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.856637
+
+Step: 701 | Rwd: -751.84 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1064.181966 | ostacoli: -31.631720 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.974767
+
+Step: 715 | Rwd: -732.84 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1074.051247 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 41.207601
+
+Step: 700 | Rwd: -712.94 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1058.134721 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.190010
+
+Step: 638 | Rwd: -620.38 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -965.740792 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.360776
+
+Step: 57 | Rwd: -413.59 | Distanza goal: 696.15 | Motivo: Collisione ostacolo
+azioni: -85.792589 | ostacoli: -30.215889 | posizione: 0.000000 | velocita: 0.000000 | progresso: 2.414376
+
+Step: 480 | Rwd: -418.40 | Distanza goal: 1.69 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -742.814199 | ostacoli: -10.509233 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.920611
+
+Step: 597 | Rwd: -586.53 | Distanza goal: 1.99 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -921.171172 | ostacoli: -0.709786 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.355307
+
+Step: 656 | Rwd: -675.43 | Distanza goal: 1.87 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1005.466775 | ostacoli: -13.195255 | posizione: 0.000000 | velocita: 0.000000 | progresso: 43.237010
+
+Step: 666 | Rwd: -696.35 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1034.988825 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 38.637237
+
+Step: 718 | Rwd: -754.63 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1102.238687 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 47.609973
+
+Step: 784 | Rwd: -902.95 | Distanza goal: 1.95 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -1210.330079 | ostacoli: -41.979662 | posizione: 0.000000 | velocita: 0.000000 | progresso: 49.356422
+
+Step: 454 | Rwd: -94.26 | Distanza goal: 1.25 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -428.163331 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.905284
+
+Step: 481 | Rwd: -117.99 | Distanza goal: 1.73 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -444.019662 | ostacoli: -8.938915 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.971874
+
+Step: 510 | Rwd: -143.01 | Distanza goal: 1.70 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -478.941699 | ostacoli: -1.747443 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.675334
+
+Step: 522 | Rwd: -163.61 | Distanza goal: 1.96 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -496.859605 | ostacoli: -5.764069 | posizione: 0.000000 | velocita: 0.000000 | progresso: 39.013537
+
+Step: 521 | Rwd: -153.62 | Distanza goal: 1.79 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -491.470794 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.846962
+
+Step: 534 | Rwd: -164.68 | Distanza goal: 1.90 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -498.618294 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 33.940422
+
+Step: 604 | Rwd: -218.04 | Distanza goal: 1.83 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -557.801183 | ostacoli: -0.701613 | posizione: 0.000000 | velocita: 0.000000 | progresso: 40.462796
+
+Step: 687 | Rwd: -297.52 | Distanza goal: 1.93 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -636.483308 | ostacoli: -6.057769 | posizione: 0.000000 | velocita: 0.000000 | progresso: 45.017182
+
+Step: 467 | Rwd: -106.62 | Distanza goal: 1.74 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -441.210263 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.589133
+
+Step: 223 | Rwd: -362.21 | Distanza goal: 282.18 | Motivo: Deviazione eccessiva
+azioni: -81.907613 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 19.696237
+
+Step: 489 | Rwd: 158.06 | Distanza goal: 1.63 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -177.821586 | ostacoli: -0.643371 | posizione: 0.000000 | velocita: 0.000000 | progresso: 36.528969
+
+Step: 501 | Rwd: 156.56 | Distanza goal: 0.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -180.815040 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.379485
+
+Step: 545 | Rwd: 136.40 | Distanza goal: 1.98 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -197.938926 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.333989
+
+Step: 474 | Rwd: 162.86 | Distanza goal: 1.52 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -171.893681 | ostacoli: -0.001249 | posizione: 0.000000 | velocita: 0.000000 | progresso: 34.751050
+
+Step: 514 | Rwd: 147.11 | Distanza goal: 1.61 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -189.949536 | ostacoli: 0.000000 | posizione: 0.000000 | velocita: 0.000000 | progresso: 37.058019
+
+Step: 572 | Rwd: 129.71 | Distanza goal: 1.92 | Motivo: TRAGUARDO RAGGIUNTO!
+azioni: -206.237577 | ostacoli: -0.011397 | posizione: 0.000000 | velocita: 0.000000 | progresso: 35.962576
+

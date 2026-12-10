@@ -48,7 +48,7 @@ rng(2);
 
 agent = get_RL_agent(obsInfo, actInfo, numObs, numAct, actLimit, Ts);
 
-env = get_RL_env(obsInfo, actInfo, actLimit, 'train_scenarios_L1.mat', "validation_scenarios_L1.mat", true, fullfile(pwd, 'registro_morti.txt'));
+env = get_RL_env(obsInfo, actInfo, actLimit, 'train_scenarios_L3.mat', "validation_scenarios_L3.mat", true, fullfile(pwd, 'registro_morti.txt'));
 
 %% Check ambiente e agente
 

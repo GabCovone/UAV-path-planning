@@ -11,7 +11,7 @@ function [statistic, scores, data] = ...
     agent.UseExplorationPolicy = false;
     
     % Set the number of consecutive evaluation episodes to run.
-    numEpisodes = 10;
+    numEpisodes = 8;
     
     % Initialize the rewards and data arrays.
     episodeRewards = zeros(numEpisodes, 1);

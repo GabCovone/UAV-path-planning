@@ -1,0 +1,2 @@
+Training effettuato tra l'8/12 e il 9/12.
+Presenza di episodi con reward troppo bassi, modifiche strutturali apposite il 9/12 e 10/12 presenti in agente_v3

@@ -30,7 +30,7 @@ if ~exist(output_dir, 'dir')
 end
 
 % Definizione dei cicli
-livelli = 2; % MODIFICA: Rigenera solo il Livello 2
+livelli = 1; % Rigenera solo i livelli scelti
 set_tipi = {'train', 'validation', 'test'};
 
 total_files = length(livelli) * length(set_tipi);
@@ -87,9 +87,10 @@ function genera_e_salva_scenari(livello, num_scenari, nome_file)
 
     % 1. Ottieni la configurazione per il livello richiesto
     config = get_level_config(livello);
-
+    
+    % temp: livello a 2 così non è usata la config del liv 1
     % 2. Genera gli scenari "grezzi" (con traiettorie di diversa lunghezza)
-    scenari_grezzi = crea_scenari_grezzi(livello, num_scenari, config.n_collision, ...
+    scenari_grezzi = crea_scenari_grezzi(2, num_scenari, config.n_collision, ...
         config.x_max, config.y_max, config.z_max, config.dynamic_obs, config.z_threshold);
 
     % 3. Esegui il padding per uniformare tutti gli scenari
@@ -106,10 +107,14 @@ function config = get_level_config(livello)
     config.paddingDynObs = true;
     
     switch livello
-        case 1 % Navigazione Base
-            config.x_max = 500; config.y_max = 500; config.z_max = 500;
-            config.n_collision = 0; config.num_dyn_obs = 0; config.statici = "no";
-            config.min_raggi = 0.0; config.max_raggi = 0.0; config.z_threshold = 4.0;
+        % case 1 % Navigazione Base
+        %     config.x_max = 500; config.y_max = 500; config.z_max = 500;
+        %     config.n_collision = 0; config.num_dyn_obs = 0; config.statici = "no";
+        %     config.min_raggi = 0.0; config.max_raggi = 0.0; config.z_threshold = 4.0;
+        case 1 % Un ostacolo statico e pochi edifici
+            config.x_max = 800; config.y_max = 800; config.z_max = 800;
+            config.n_collision = 5; config.num_dyn_obs = 1; config.statici = "si";
+            config.min_raggi = 2.0; config.max_raggi = 5.0; config.z_threshold = 1.5;
         case 2 % Evasione Ostacoli Statici
             config.x_max = 1000; config.y_max = 1000; config.z_max = 1000;
             config.n_collision = 40; config.num_dyn_obs = 0; config.statici = "si";

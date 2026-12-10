@@ -37,7 +37,7 @@ function env = get_RL_env(obsInfo, actInfo, actLimit, path_DB_scenari, path_DB_s
     assignin('base', 'max_deviazione_vel', max_deviazione_vel);
 
     max_vel = 30; % Massima velocità lineare
-    max_angular_vel = double(pi); % Massima velocità angolare
+    max_angular_vel = 5; %double(pi); % Massima velocità angolare
     assignin('base', 'max_vel', max_vel);
     assignin('base', 'max_angular_vel', max_angular_vel);
     
